@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/clover-guild-job-board",
+  "version": "0.1.0",
+  "description": "Move fictional peaceful guild errands through waiting, active and completed workflow columns; undo the most recent change.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "guild-job-board.css",
+    "guild-job-board.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/black-clover-fan-ui.git",
+    "directory": "guild-job-board"
+  }
+}
