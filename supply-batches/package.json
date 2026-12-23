@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/clover-supply-batches",
+  "version": "0.1.0",
+  "description": "Split a fictional shipment into full crates of chosen capacity and a remainder, showing every modeled crate and exact total.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "supply-batches.css",
+    "supply-batches.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/black-clover-fan-ui.git",
+    "directory": "supply-batches"
+  }
+}
