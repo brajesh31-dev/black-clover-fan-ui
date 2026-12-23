@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/clover-letter-route",
+  "version": "0.1.0",
+  "description": "Find the fewest-hop route between fictional guild desks by breadth-first search, and close a hallway to see an alternate path.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "letter-route.css",
+    "letter-route.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/black-clover-fan-ui.git",
+    "directory": "letter-route"
+  }
+}
