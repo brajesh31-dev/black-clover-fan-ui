@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/clover-sliding-table",
+  "version": "0.1.0",
+  "description": "Slide adjacent numbered tiles into the empty space of a solvable sample puzzle; detect solved order and undo legal moves.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "sliding-table.css",
+    "sliding-table.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/black-clover-fan-ui.git",
+    "directory": "sliding-table"
+  }
+}
