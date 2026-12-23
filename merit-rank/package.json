@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/clover-merit-rank",
+  "version": "0.1.0",
+  "description": "Explore fictional guild membership tiers from model merit points, with actual threshold progress and reversible adjustments.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "merit-rank.css",
+    "merit-rank.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/black-clover-fan-ui.git",
+    "directory": "merit-rank"
+  }
+}
