@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/clover-shelf-transfer",
+  "version": "0.1.0",
+  "description": "Move decorative indivisible tokens between two fictional shelves with capacity constraints while conserving the total.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "shelf-transfer.css",
+    "shelf-transfer.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/black-clover-fan-ui.git",
+    "directory": "shelf-transfer"
+  }
+}
