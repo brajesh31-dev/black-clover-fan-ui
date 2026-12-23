@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/clover-spiral-page",
+  "version": "0.1.0",
+  "description": "Draw an illustrative Archimedean spiral using turn count and radial extent; export the exact geometric path SVG.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "spiral-page.css",
+    "spiral-page.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/black-clover-fan-ui.git",
+    "directory": "spiral-page"
+  }
+}
