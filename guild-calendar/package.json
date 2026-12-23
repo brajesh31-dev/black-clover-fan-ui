@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/clover-guild-calendar",
+  "version": "0.1.0",
+  "description": "Calculate actual ending time of a fictional meeting and detect overlap against fixed guild appointments.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "guild-calendar.css",
+    "guild-calendar.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/black-clover-fan-ui.git",
+    "directory": "guild-calendar"
+  }
+}
