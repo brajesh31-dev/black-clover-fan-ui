@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/clover-page-margins",
+  "version": "0.1.0",
+  "description": "Adjust modeled page size, aspect ratio and border margin to calculate printable area with exact dimensions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "page-margins.css",
+    "page-margins.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/black-clover-fan-ui.git",
+    "directory": "page-margins"
+  }
+}
