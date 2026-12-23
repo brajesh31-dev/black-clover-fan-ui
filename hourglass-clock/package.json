@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/clover-hourglass-clock",
+  "version": "0.1.0",
+  "description": "Run a local countdown with a live hourglass fill model, pause/resume and reset; no real timing or safety dependence.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "hourglass-clock.css",
+    "hourglass-clock.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/black-clover-fan-ui.git",
+    "directory": "hourglass-clock"
+  }
+}
