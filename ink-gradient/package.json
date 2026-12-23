@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/clover-ink-gradient",
+  "version": "0.1.0",
+  "description": "Generate a sequence of interpolated RGB color swatches between two digital inks, select swatch count, and export a real SVG gradient strip.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "ink-gradient.css",
+    "ink-gradient.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/black-clover-fan-ui.git",
+    "directory": "ink-gradient"
+  }
+}
