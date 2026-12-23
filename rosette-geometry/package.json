@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/clover-rosette-geometry",
+  "version": "0.1.0",
+  "description": "Compose a purely decorative botanical rosette using petals, color and central gap; export a generic original SVG, not any series emblem.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "rosette-geometry.css",
+    "rosette-geometry.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/black-clover-fan-ui.git",
+    "directory": "rosette-geometry"
+  }
+}
