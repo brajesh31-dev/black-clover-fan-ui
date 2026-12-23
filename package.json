@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/black-clover-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional guild grimoire components inspired by Black Clover, unofficial fan UI.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "guild-job-board",
+    "guild-calendar",
+    "team-capacity",
+    "guild-ticket-queue",
+    "letter-route",
+    "merit-rank",
+    "shelf-transfer",
+    "registration-ledger",
+    "supply-batches",
+    "report-editor",
+    "rosette-geometry",
+    "ink-gradient",
+    "diamond-tiles",
+    "knot-lattice",
+    "spiral-page",
+    "reading-estimate",
+    "scroll-catalog",
+    "page-margins",
+    "bookmark-print",
+    "friendly-cipher",
+    "sliding-table",
+    "constellation-sequence",
+    "dice-distribution",
+    "hourglass-clock",
+    "garden-fountain"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/black-clover-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "guild-grimoire",
+    "guild-records",
+    "geometry",
+    "accessibility"
+  ]
+}
