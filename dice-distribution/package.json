@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/clover-dice-distribution",
+  "version": "0.1.0",
+  "description": "Enumerate the theoretical sum distribution for two model numbered dice of chosen side counts, with exact combinations and SVG-like bars; no gambling.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "dice-distribution.css",
+    "dice-distribution.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/black-clover-fan-ui.git",
+    "directory": "dice-distribution"
+  }
+}
