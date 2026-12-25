@@ -1,0 +1,32 @@
+{
+  "component": "reading-estimate",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "progress",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "page-label",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "estimate",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
