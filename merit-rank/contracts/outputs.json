@@ -1,0 +1,32 @@
+{
+  "component": "merit-rank",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "badge",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "bar",
+      "tag": "i",
+      "attributes": {}
+    },
+    {
+      "id": "statusline",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
