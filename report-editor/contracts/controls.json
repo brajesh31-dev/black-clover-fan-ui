@@ -1,0 +1,32 @@
+{
+  "component": "report-editor",
+  "controls": [
+    {
+      "id": "title",
+      "tag": "input",
+      "attributes": {
+        "maxlength": "50",
+        "value": "Library report"
+      }
+    },
+    {
+      "id": "body",
+      "tag": "textarea",
+      "attributes": {
+        "maxlength": "240"
+      }
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Download report"
+    },
+    {
+      "id": "clear",
+      "tag": "button",
+      "attributes": {},
+      "label": "Clear body"
+    }
+  ]
+}
