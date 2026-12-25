@@ -1,0 +1,15 @@
+{
+  "component": "shelf-transfer",
+  "title": "Shelf Transfer",
+  "description": "Move two tokens right to produce West 3/6 and East 5/6. A second right transfer is rejected. Undo returns West 5/6 and East 3/6 without creating tokens.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#right"
+    }
+  ],
+  "expected": {
+    "selector": "#shelves h3",
+    "text": "West · 3/6"
+  }
+}
