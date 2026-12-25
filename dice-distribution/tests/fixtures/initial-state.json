@@ -1,0 +1,19 @@
+{
+  "component": "dice-distribution",
+  "controlDefaults": {
+    "a": {
+      "type": "range",
+      "min": "2",
+      "max": "8",
+      "value": "6"
+    },
+    "b": {
+      "type": "range",
+      "min": "2",
+      "max": "8",
+      "value": "6"
+    },
+    "save": {}
+  },
+  "stateDescription": "Two positive integer side counts are used to enumerate all ordered pairs. Each sum key accumulates its exact frequencies; model combination total is product of side counts. Bars normalize by the largest frequency."
+}
