@@ -1,0 +1,5 @@
+{
+  "component": "hourglass-clock",
+  "selector": "#summary",
+  "text": "PAUSED / READY"
+}
