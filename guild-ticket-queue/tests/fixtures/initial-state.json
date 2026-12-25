@@ -1,0 +1,14 @@
+{
+  "component": "guild-ticket-queue",
+  "controlDefaults": {
+    "name": {
+      "value": "Garden visitor",
+      "maxlength": "24"
+    },
+    "priority": {},
+    "issue": {},
+    "call": {},
+    "undo": {}
+  },
+  "stateDescription": "Ticket records have monotonic IDs and priority values. Sorting descends priority then ascends ID, giving priority-first FIFO. Calling pushes the first sorted record onto reversible history."
+}
