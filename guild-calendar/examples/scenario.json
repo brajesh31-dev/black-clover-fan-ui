@@ -1,0 +1,16 @@
+{
+  "component": "guild-calendar",
+  "title": "Guild Calendar",
+  "description": "Start 09:15 and set duration 120 minutes. Library and Garden overlap. Move start to 23:45 to display 01:45 +1 day and no fixed-day overlap. Clear or restore initial reference.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#duration",
+      "value": "120"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 CONFLICTS"
+  }
+}
