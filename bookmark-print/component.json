@@ -1,0 +1,17 @@
+{
+  "slug": "bookmark-print",
+  "title": "Bookmark Print",
+  "category": "Library desk",
+  "description": "Create a decorative bookmark with personalized initial, border motif and ribbon color; export a printable standalone SVG.",
+  "package": "@brajesh31-dev/clover-bookmark-print",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "bookmark-print.css",
+  "script": "bookmark-print.js",
+  "art": "assets/bookmark-print.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
