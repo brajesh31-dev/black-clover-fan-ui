@@ -1,0 +1,20 @@
+{
+  "component": "guild-ticket-queue",
+  "title": "Guild Ticket Queue",
+  "description": "Choose Scheduled priority and issue Garden visitor. It becomes next before Reader. Call then undo; Garden visitor returns ahead of the earlier standard tickets. Blank name creates no record.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#priority",
+      "value": "1"
+    },
+    {
+      "kind": "click",
+      "selector": "#issue"
+    }
+  ],
+  "expected": {
+    "selector": "#next",
+    "text": "NEXT · Garden visitor"
+  }
+}
