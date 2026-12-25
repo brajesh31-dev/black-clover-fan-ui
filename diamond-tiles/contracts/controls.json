@@ -1,0 +1,17 @@
+{
+  "component": "diamond-tiles",
+  "controls": [
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo swap"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Restore pattern"
+    }
+  ]
+}
