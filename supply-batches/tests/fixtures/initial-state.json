@@ -1,0 +1,19 @@
+{
+  "component": "supply-batches",
+  "controlDefaults": {
+    "units": {
+      "type": "range",
+      "min": "0",
+      "max": "48",
+      "value": "26"
+    },
+    "capacity": {
+      "type": "range",
+      "min": "3",
+      "max": "12",
+      "value": "8"
+    },
+    "reset": {}
+  },
+  "stateDescription": "Integer token quantity divided by crate capacity yields floor quotient and modulus. Each full crate displays capacity; a final crate appears only when remainder is positive."
+}
