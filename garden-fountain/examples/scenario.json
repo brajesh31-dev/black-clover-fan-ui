@@ -1,0 +1,21 @@
+{
+  "component": "garden-fountain",
+  "title": "Garden Fountain",
+  "description": "Set five pairs for ten model arcs. Change height to 130; curve path coordinates update while count stays ten. Export captures actual vector geometry.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#pairs",
+      "value": "5"
+    },
+    {
+      "kind": "value",
+      "selector": "#height",
+      "value": "130"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "10 MODEL ARCS"
+  }
+}
