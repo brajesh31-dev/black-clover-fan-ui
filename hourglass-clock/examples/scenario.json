@@ -1,0 +1,24 @@
+{
+  "component": "hourglass-clock",
+  "title": "Hourglass Clock",
+  "description": "Choose 20 seconds; display 20.0 s. Start for RUNNING, pause for PAUSED / READY, then reset for 20.0 s. Browser scheduler may affect rendering intervals.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#duration",
+      "value": "20"
+    },
+    {
+      "kind": "click",
+      "selector": "#start"
+    },
+    {
+      "kind": "click",
+      "selector": "#pause"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "PAUSED / READY"
+  }
+}
