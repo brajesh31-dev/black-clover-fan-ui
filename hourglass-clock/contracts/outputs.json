@@ -1,0 +1,32 @@
+{
+  "component": "hourglass-clock",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "upper",
+      "tag": "path",
+      "attributes": {}
+    },
+    {
+      "id": "lower",
+      "tag": "path",
+      "attributes": {}
+    },
+    {
+      "id": "clock",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
