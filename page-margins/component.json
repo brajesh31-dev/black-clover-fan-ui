@@ -1,0 +1,17 @@
+{
+  "slug": "page-margins",
+  "title": "Page Margins",
+  "category": "Library desk",
+  "description": "Adjust modeled page size, aspect ratio and border margin to calculate printable area with exact dimensions.",
+  "package": "@brajesh31-dev/clover-page-margins",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "page-margins.css",
+  "script": "page-margins.js",
+  "art": "assets/page-margins.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
