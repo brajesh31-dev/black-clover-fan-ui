@@ -1,0 +1,32 @@
+{
+  "component": "report-editor",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "heading",
+      "tag": "h2",
+      "attributes": {}
+    },
+    {
+      "id": "preview",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "count",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
