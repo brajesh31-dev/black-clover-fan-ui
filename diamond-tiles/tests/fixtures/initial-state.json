@@ -1,0 +1,8 @@
+{
+  "component": "diamond-tiles",
+  "controlDefaults": {
+    "undo": {},
+    "reset": {}
+  },
+  "stateDescription": "Nine tile values initially repeat Emerald, Gold, Ivory three times. First click stores selection, second swaps two positions if distinct. Snapshots preserve old permutation and undo restores it."
+}
