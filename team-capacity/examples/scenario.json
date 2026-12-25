@@ -1,0 +1,20 @@
+{
+  "component": "team-capacity",
+  "title": "Team Capacity",
+  "description": "Select duty weight three and assign to the original member. Total becomes 3/12 POINTS. Repeat to reject capacity excess. Release named duty to restore zero; other members remain unchanged.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#duty",
+      "value": "3"
+    },
+    {
+      "kind": "click",
+      "selector": "#assign"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "3/12 POINTS"
+  }
+}
