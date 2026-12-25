@@ -1,0 +1,58 @@
+{
+  "component": "bookmark-print",
+  "controls": [
+    {
+      "id": "name",
+      "tag": "input",
+      "attributes": {
+        "value": "GC",
+        "maxlength": "3"
+      }
+    },
+    {
+      "id": "shape",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Diamond",
+          "label": "Diamond",
+          "selected": false
+        },
+        {
+          "value": "Circle",
+          "label": "Circle",
+          "selected": false
+        },
+        {
+          "value": "Leaf",
+          "label": "Leaf",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "color",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#427151",
+          "label": "Emerald",
+          "selected": false
+        },
+        {
+          "value": "#ae944f",
+          "label": "Gold",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Download bookmark"
+    }
+  ]
+}
