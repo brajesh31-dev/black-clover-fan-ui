@@ -1,0 +1,3 @@
+'use strict';
+const assert=require('node:assert/strict');
+module.exports={name:"knot-lattice",run:async(page,base)=>{await page.goto(base+'/knot-lattice/examples/index.html');await page.locator('#run').waitFor();await page.waitForFunction(()=>!document.querySelector('#run').disabled);await page.locator('#run').click();await page.waitForFunction(()=>document.querySelector('#result').dataset.pass!==undefined);assert.equal(await page.locator('#result').getAttribute('data-pass'),'true');assert.equal(await page.locator('#result').textContent(),"PASS: Odd degree: B, C");assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true)}};
