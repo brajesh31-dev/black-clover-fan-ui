@@ -1,0 +1,5 @@
+{
+  "component": "constellation-sequence",
+  "selector": "#result",
+  "text": "Sequence complete!"
+}
