@@ -1,0 +1,30 @@
+{
+  "component": "guild-calendar",
+  "controls": [
+    {
+      "id": "start",
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "09:15"
+      }
+    },
+    {
+      "id": "duration",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "15",
+        "max": "180",
+        "step": "15",
+        "value": "60"
+      }
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Restore meeting"
+    }
+  ]
+}
