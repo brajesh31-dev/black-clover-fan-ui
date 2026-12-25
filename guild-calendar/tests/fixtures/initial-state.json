@@ -1,0 +1,18 @@
+{
+  "component": "guild-calendar",
+  "controlDefaults": {
+    "start": {
+      "type": "time",
+      "value": "09:15"
+    },
+    "duration": {
+      "type": "range",
+      "min": "15",
+      "max": "180",
+      "step": "15",
+      "value": "60"
+    },
+    "reset": {}
+  },
+  "stateDescription": "Three fixed same-day appointments use minute intervals, and candidates use start plus duration. Strict intersection counts actual overlaps; display wraps after midnight, but comparisons only reference the fixed original day."
+}
