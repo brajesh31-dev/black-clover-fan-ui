@@ -1,0 +1,13 @@
+{
+  "component": "bookmark-print",
+  "controlDefaults": {
+    "name": {
+      "value": "GC",
+      "maxlength": "3"
+    },
+    "shape": {},
+    "color": {},
+    "save": {}
+  },
+  "stateDescription": "Uppercased input populates SVG text. Ribbon fill uses selected color; a fixed set of three centers supports circle, leaf or diamond motifs, drawn as basic SVG shapes."
+}
