@@ -1,0 +1,21 @@
+{
+  "component": "reading-estimate",
+  "title": "Reading Estimate",
+  "description": "Default remaining model time is three hours. Set completed to sixty for 50% READ, then rate sixty for one model hour left. Reset restores the original page/rate values.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#done",
+      "value": "60"
+    },
+    {
+      "kind": "value",
+      "selector": "#rate",
+      "value": "60"
+    }
+  ],
+  "expected": {
+    "selector": "#estimate",
+    "text": "1.00 model hours left · 2.00 total"
+  }
+}
