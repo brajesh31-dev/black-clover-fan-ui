@@ -1,0 +1,15 @@
+{
+  "component": "shelf-transfer",
+  "controlDefaults": {
+    "units": {
+      "type": "range",
+      "min": "1",
+      "max": "5",
+      "value": "2"
+    },
+    "right": {},
+    "left": {},
+    "undo": {}
+  },
+  "stateDescription": "Two shelf counts initially five and three, each capacity six, conserve eight tokens. A transfer applies an indivisible selected quantity in one direction; rejection leaves both values unchanged. History stores pairs."
+}
