@@ -1,0 +1,19 @@
+{
+  "component": "sliding-table",
+  "title": "Sliding Table",
+  "description": "Choose adjacent Tile 7 then Tile 8 to solve; result becomes Solved! Undo returns one move earlier. Tile 1 is initially disabled because nonadjacent.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Tile 7"
+    },
+    {
+      "kind": "named",
+      "selector": "Tile 8"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "Solved!"
+  }
+}
