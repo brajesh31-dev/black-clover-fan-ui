@@ -1,0 +1,11 @@
+{
+  "component": "knot-lattice",
+  "controls": [
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Clear links"
+    }
+  ]
+}
