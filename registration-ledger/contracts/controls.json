@@ -1,0 +1,39 @@
+{
+  "component": "registration-ledger",
+  "controls": [
+    {
+      "id": "name",
+      "tag": "input",
+      "attributes": {
+        "value": "Asta",
+        "maxlength": "35"
+      }
+    },
+    {
+      "id": "code",
+      "tag": "input",
+      "attributes": {
+        "value": "GC-101",
+        "maxlength": "15"
+      }
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "attributes": {},
+      "label": "Register reader"
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo removal"
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Export ledger"
+    }
+  ]
+}
