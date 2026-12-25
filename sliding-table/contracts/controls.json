@@ -1,0 +1,17 @@
+{
+  "component": "sliding-table",
+  "controls": [
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo move"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Restore sample"
+    }
+  ]
+}
