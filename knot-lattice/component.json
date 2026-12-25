@@ -1,0 +1,17 @@
+{
+  "slug": "knot-lattice",
+  "title": "Knot Lattice",
+  "category": "Grimoire geometry",
+  "description": "Select edges between decorative lattice points and calculate the graph degree at each vertex; highlight nodes with odd degree.",
+  "package": "@brajesh31-dev/clover-knot-lattice",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "knot-lattice.css",
+  "script": "knot-lattice.js",
+  "art": "assets/knot-lattice.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
