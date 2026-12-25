@@ -1,0 +1,76 @@
+{
+  "component": "letter-route",
+  "controls": [
+    {
+      "id": "from",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Gate",
+          "label": "Gate",
+          "selected": false
+        },
+        {
+          "value": "Hall",
+          "label": "Hall",
+          "selected": false
+        },
+        {
+          "value": "Study",
+          "label": "Study",
+          "selected": false
+        },
+        {
+          "value": "Garden",
+          "label": "Garden",
+          "selected": false
+        },
+        {
+          "value": "Library",
+          "label": "Library",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "to",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Library",
+          "label": "Library",
+          "selected": false
+        },
+        {
+          "value": "Gate",
+          "label": "Gate",
+          "selected": false
+        },
+        {
+          "value": "Hall",
+          "label": "Hall",
+          "selected": false
+        },
+        {
+          "value": "Study",
+          "label": "Study",
+          "selected": false
+        },
+        {
+          "value": "Garden",
+          "label": "Garden",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "closed",
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox"
+      }
+    }
+  ]
+}
