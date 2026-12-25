@@ -1,0 +1,48 @@
+{
+  "component": "guild-ticket-queue",
+  "controls": [
+    {
+      "id": "name",
+      "tag": "input",
+      "attributes": {
+        "value": "Garden visitor",
+        "maxlength": "24"
+      }
+    },
+    {
+      "id": "priority",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "0",
+          "label": "Standard",
+          "selected": false
+        },
+        {
+          "value": "1",
+          "label": "Scheduled",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "issue",
+      "tag": "button",
+      "attributes": {},
+      "label": "Issue ticket"
+    },
+    {
+      "id": "call",
+      "tag": "button",
+      "attributes": {},
+      "label": "Call next"
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo call"
+    }
+  ]
+}
