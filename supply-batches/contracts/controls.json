@@ -1,0 +1,31 @@
+{
+  "component": "supply-batches",
+  "controls": [
+    {
+      "id": "units",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "48",
+        "value": "26"
+      }
+    },
+    {
+      "id": "capacity",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "3",
+        "max": "12",
+        "value": "8"
+      }
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Restore sample"
+    }
+  ]
+}
