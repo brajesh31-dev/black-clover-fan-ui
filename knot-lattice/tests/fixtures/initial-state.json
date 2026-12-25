@@ -1,0 +1,7 @@
+{
+  "component": "knot-lattice",
+  "controlDefaults": {
+    "reset": {}
+  },
+  "stateDescription": "Six possible undirected edges between four fixed vertices are indexed in a set. Degree of each vertex is count of incident selected edges. Odd-degree vertices are listed separately."
+}
