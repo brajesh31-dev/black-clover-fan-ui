@@ -1,0 +1,5 @@
+{
+  "component": "reading-estimate",
+  "selector": "#estimate",
+  "text": "1.00 model hours left · 2.00 total"
+}
