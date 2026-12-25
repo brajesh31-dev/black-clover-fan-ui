@@ -1,0 +1,12 @@
+{
+  "component": "scroll-catalog",
+  "controlDefaults": {
+    "query": {
+      "type": "search"
+    },
+    "shelf": {},
+    "order": {},
+    "clear": {}
+  },
+  "stateDescription": "Five fixed records carry title, shelf and page count. Query filters case-insensitive substring, shelf is exact except All, and page/title sort orders the filtered list."
+}
