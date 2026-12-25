@@ -1,0 +1,20 @@
+{
+  "component": "merit-rank",
+  "title": "Merit Rank",
+  "description": "Set points to 49 and add five to reach 54, moving from Reader to Archivist. Subtract five reverses tier; compare 0 and 100 endpoints.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#points",
+      "value": "49"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#badge",
+    "text": "Archivist"
+  }
+}
