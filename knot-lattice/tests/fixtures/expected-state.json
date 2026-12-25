@@ -1,0 +1,5 @@
+{
+  "component": "knot-lattice",
+  "selector": "#odd",
+  "text": "Odd degree: B, C"
+}
