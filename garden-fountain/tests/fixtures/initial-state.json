@@ -1,0 +1,19 @@
+{
+  "component": "garden-fountain",
+  "controlDefaults": {
+    "pairs": {
+      "type": "range",
+      "min": "1",
+      "max": "5",
+      "value": "3"
+    },
+    "height": {
+      "type": "range",
+      "min": "30",
+      "max": "130",
+      "value": "90"
+    },
+    "save": {}
+  },
+  "stateDescription": "For each chosen pair index and direction, the program constructs a quadratic decorative curve from center to symmetric endpoint. Height controls control-point elevation; summary is twice pair count."
+}
