@@ -1,0 +1,17 @@
+{
+  "slug": "friendly-cipher",
+  "title": "Friendly Cipher",
+  "category": "Library desk",
+  "description": "Encode and decode harmless fictional friendly notes using a toy Caesar shift; preserve case and punctuation, and export the result.",
+  "package": "@brajesh31-dev/clover-friendly-cipher",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "friendly-cipher.css",
+  "script": "friendly-cipher.js",
+  "art": "assets/friendly-cipher.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
