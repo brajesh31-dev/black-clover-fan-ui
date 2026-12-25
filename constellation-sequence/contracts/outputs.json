@@ -1,0 +1,32 @@
+{
+  "component": "constellation-sequence",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "sample",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "choices",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "result",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
