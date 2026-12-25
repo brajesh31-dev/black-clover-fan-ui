@@ -1,0 +1,3 @@
+'use strict';
+const assert=require('node:assert/strict');
+module.exports={name:"letter-route",run:async(page,base)=>{await page.goto(base+'/letter-route/examples/index.html');await page.locator('#run').waitFor();await page.waitForFunction(()=>!document.querySelector('#run').disabled);await page.locator('#run').click();await page.waitForFunction(()=>document.querySelector('#result').dataset.pass!==undefined);assert.equal(await page.locator('#result').getAttribute('data-pass'),'true');assert.equal(await page.locator('#result').textContent(),"PASS: Gate \u2192 Garden \u2192 Study \u2192 Library \u00b7 3 hops");assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true)}};
