@@ -1,0 +1,37 @@
+{
+  "component": "bookmark-print",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "bookmark",
+      "tag": "svg",
+      "attributes": {}
+    },
+    {
+      "id": "ribbon",
+      "tag": "path",
+      "attributes": {}
+    },
+    {
+      "id": "motif",
+      "tag": "g",
+      "attributes": {}
+    },
+    {
+      "id": "initial",
+      "tag": "text",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
