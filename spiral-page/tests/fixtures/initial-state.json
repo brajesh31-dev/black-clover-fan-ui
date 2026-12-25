@@ -1,0 +1,19 @@
+{
+  "component": "spiral-page",
+  "controlDefaults": {
+    "turns": {
+      "type": "range",
+      "min": "1",
+      "max": "8",
+      "value": "3"
+    },
+    "radius": {
+      "type": "range",
+      "min": "30",
+      "max": "120",
+      "value": "100"
+    },
+    "save": {}
+  },
+  "stateDescription": "The mathematical Archimedean spiral uses 241 sampled points; t from zero to one defines radius r*t and angle t*n*2π. A polyline length sums distances between sampled neighbors."
+}
