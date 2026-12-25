@@ -1,0 +1,32 @@
+{
+  "component": "ink-gradient",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "gradient",
+      "tag": "svg",
+      "attributes": {}
+    },
+    {
+      "id": "swatches",
+      "tag": "g",
+      "attributes": {}
+    },
+    {
+      "id": "values",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
