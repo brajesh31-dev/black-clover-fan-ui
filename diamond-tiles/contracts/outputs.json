@@ -1,0 +1,27 @@
+{
+  "component": "diamond-tiles",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "tiles",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "counts",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
