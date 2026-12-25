@@ -1,0 +1,5 @@
+{
+  "component": "sliding-table",
+  "selector": "#result",
+  "text": "Solved!"
+}
