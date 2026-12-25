@@ -1,0 +1,11 @@
+{
+  "component": "letter-route",
+  "controlDefaults": {
+    "from": {},
+    "to": {},
+    "closed": {
+      "type": "checkbox"
+    }
+  },
+  "stateDescription": "Five toy nodes and six unweighted undirected edges form a graph. Breadth-first search explores unseen neighbor paths, with a checkbox removing just the Gate–Hall edge. Same origin/destination yields zero hops."
+}
