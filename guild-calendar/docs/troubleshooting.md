@@ -1,0 +1,11 @@
+# Guild Calendar: reproducible troubleshooting
+
+**Unexpected output:** begin with a fresh standalone page, not an existing gallery iframe. Practice: Start 09:15 and set duration 120 minutes. Library and Garden overlap. Move start to 23:45 to display 01:45 +1 day and no fixed-day overlap. Clear or restore initial reference.
+
+The expected independent fixture result is 2 CONFLICTS; inspect `#summary` after native events. Model: Three fixed same-day appointments use minute intervals, and candidates use start plus duration. Strict intersection counts actual overlaps; display wraps after midnight, but comparisons only reference the fixed original day.
+
+**Host integration issue:** if standalone works but iframe does not, check local HTTP origin, relative paths and that fixture JSON loads. A value assignment alone does not dispatch an input/change event. Review actual control IDs in [API](../API.md).
+
+**Visual issue:** verify decode of the component WebP or neutral SVG replacement and actual scroll width. Do not remove labels, disabled states or focus outlines just to fit a layout. Read ending time and named collisions independently of highlighted cards. Native time/range controls have keyboard behavior.
+
+**Local export limit:** A toy same-day calendar model, not real reservations or timezone scheduling. Do not send any personal details or simulate actual service calls. Preserve exact test failure logs and viewport rather than changing assertions simply to get passing output.
