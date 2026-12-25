@@ -1,0 +1,5 @@
+{
+  "component": "dice-distribution",
+  "selector": "#total",
+  "text": "12 equally likely model combinations"
+}
