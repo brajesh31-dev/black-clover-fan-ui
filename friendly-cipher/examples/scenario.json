@@ -1,0 +1,15 @@
+{
+  "component": "friendly-cipher",
+  "title": "Friendly Cipher",
+  "description": "The encrypted initial note Phhw dw wkh oleudub. reverses to Meet at the library. Repeating reverse restores cipher text; numbers are untouched.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#reverse"
+    }
+  ],
+  "expected": {
+    "selector": "#output",
+    "text": "Meet at the library."
+  }
+}
