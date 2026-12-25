@@ -1,0 +1,17 @@
+{
+  "slug": "letter-route",
+  "title": "Letter Route",
+  "category": "Guild operations",
+  "description": "Find the fewest-hop route between fictional guild desks by breadth-first search, and close a hallway to see an alternate path.",
+  "package": "@brajesh31-dev/clover-letter-route",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "letter-route.css",
+  "script": "letter-route.js",
+  "art": "assets/letter-route.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
