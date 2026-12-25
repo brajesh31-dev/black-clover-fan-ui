@@ -1,0 +1,16 @@
+{
+  "component": "report-editor",
+  "title": "Report Editor",
+  "description": "Enter Three little words for 3 words · 18/240 characters. Clear empties body only. Multiple whitespace changes character count but not the count of nonempty words.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#body",
+      "value": "Three little words"
+    }
+  ],
+  "expected": {
+    "selector": "#count",
+    "text": "3 words · 18/240 characters"
+  }
+}
