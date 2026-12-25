@@ -1,0 +1,27 @@
+{
+  "component": "guild-ticket-queue",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "next",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "queue",
+      "tag": "ol",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
