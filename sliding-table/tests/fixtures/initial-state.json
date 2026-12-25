@@ -1,0 +1,8 @@
+{
+  "component": "sliding-table",
+  "controlDefaults": {
+    "undo": {},
+    "reset": {}
+  },
+  "stateDescription": "A fixed solvable 3×3 board has blank value zero and numbered values one through eight. Manhattan distance of one from blank permits movement. Full snapshots support undo and solved state disables additional moves."
+}
