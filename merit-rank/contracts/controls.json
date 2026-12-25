@@ -1,0 +1,33 @@
+{
+  "component": "merit-rank",
+  "controls": [
+    {
+      "id": "points",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "100",
+        "value": "27"
+      }
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "attributes": {},
+      "label": "Add 5 points"
+    },
+    {
+      "id": "sub",
+      "tag": "button",
+      "attributes": {},
+      "label": "Remove 5 points"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Restore sample"
+    }
+  ]
+}
