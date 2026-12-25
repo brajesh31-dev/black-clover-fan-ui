@@ -1,0 +1,31 @@
+{
+  "component": "spiral-page",
+  "controls": [
+    {
+      "id": "turns",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "8",
+        "value": "3"
+      }
+    },
+    {
+      "id": "radius",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "30",
+        "max": "120",
+        "value": "100"
+      }
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Export spiral"
+    }
+  ]
+}
