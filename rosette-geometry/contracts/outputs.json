@@ -1,0 +1,32 @@
+{
+  "component": "rosette-geometry",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "rosette",
+      "tag": "svg",
+      "attributes": {}
+    },
+    {
+      "id": "petals",
+      "tag": "g",
+      "attributes": {}
+    },
+    {
+      "id": "center",
+      "tag": "circle",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
