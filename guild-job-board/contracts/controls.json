@@ -1,0 +1,17 @@
+{
+  "component": "guild-job-board",
+  "controls": [
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo move"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Restore board"
+    }
+  ]
+}
