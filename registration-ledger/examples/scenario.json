@@ -1,0 +1,15 @@
+{
+  "component": "registration-ledger",
+  "title": "Registration Ledger",
+  "description": "Add the initial GC-101 reader. Reenter gc-101 and verify duplicate rejection after normalization. Remove and restore the existing record; export returns its code, not a second copy.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 READERS"
+  }
+}
