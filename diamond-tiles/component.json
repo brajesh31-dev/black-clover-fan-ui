@@ -1,0 +1,17 @@
+{
+  "slug": "diamond-tiles",
+  "title": "Diamond Tiles",
+  "category": "Grimoire geometry",
+  "description": "Choose two colored geometric tiles to swap positions, retain the palette counts and undo the most recent swap.",
+  "package": "@brajesh31-dev/clover-diamond-tiles",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "diamond-tiles.css",
+  "script": "diamond-tiles.js",
+  "art": "assets/diamond-tiles.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
