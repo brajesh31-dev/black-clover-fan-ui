@@ -1,0 +1,18 @@
+{
+  "component": "friendly-cipher",
+  "controlDefaults": {
+    "input": {
+      "maxlength": "180"
+    },
+    "shift": {
+      "type": "range",
+      "min": "0",
+      "max": "25",
+      "value": "3"
+    },
+    "mode": {},
+    "reverse": {},
+    "save": {}
+  },
+  "stateDescription": "Toy Caesar shifts only ASCII Latin letters by selected offset, with sign determined by mode. Punctuation and case stay unchanged. Reverse copies current output into input and flips mode."
+}
