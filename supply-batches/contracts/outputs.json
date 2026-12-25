@@ -1,0 +1,27 @@
+{
+  "component": "supply-batches",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "crates",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "result",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
