@@ -1,0 +1,5 @@
+{
+  "component": "letter-route",
+  "selector": "#path",
+  "text": "Gate → Garden → Study → Library · 3 hops"
+}
