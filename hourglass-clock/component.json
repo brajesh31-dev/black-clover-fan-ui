@@ -1,0 +1,17 @@
+{
+  "slug": "hourglass-clock",
+  "title": "Hourglass Clock",
+  "category": "Puzzle salon",
+  "description": "Run a local countdown with a live hourglass fill model, pause/resume and reset; no real timing or safety dependence.",
+  "package": "@brajesh31-dev/clover-hourglass-clock",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "hourglass-clock.css",
+  "script": "hourglass-clock.js",
+  "art": "assets/hourglass-clock.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
