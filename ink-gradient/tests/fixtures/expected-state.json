@@ -1,0 +1,5 @@
+{
+  "component": "ink-gradient",
+  "selector": "#values",
+  "text": "#000000#808080#FFFFFF"
+}
