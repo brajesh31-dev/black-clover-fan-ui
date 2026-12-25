@@ -1,0 +1,17 @@
+{
+  "slug": "ink-gradient",
+  "title": "Ink Gradient",
+  "category": "Grimoire geometry",
+  "description": "Generate a sequence of interpolated RGB color swatches between two digital inks, select swatch count, and export a real SVG gradient strip.",
+  "package": "@brajesh31-dev/clover-ink-gradient",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "ink-gradient.css",
+  "script": "ink-gradient.js",
+  "art": "assets/ink-gradient.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
