@@ -1,0 +1,17 @@
+{
+  "slug": "rosette-geometry",
+  "title": "Rosette Geometry",
+  "category": "Grimoire geometry",
+  "description": "Compose a purely decorative botanical rosette using petals, color and central gap; export a generic original SVG, not any series emblem.",
+  "package": "@brajesh31-dev/clover-rosette-geometry",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "rosette-geometry.css",
+  "script": "rosette-geometry.js",
+  "art": "assets/rosette-geometry.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
