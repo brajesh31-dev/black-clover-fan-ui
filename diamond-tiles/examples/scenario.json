@@ -1,0 +1,15 @@
+{
+  "component": "diamond-tiles",
+  "title": "Diamond Tiles",
+  "description": "Select Tile 1 Emerald: summary requests second tile. Choose Tile 2 Gold and read new tile labels. Counts remain three each. Undo restores both positions and clears selection.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Tile 1 Emerald"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "SELECT SECOND TILE"
+  }
+}
