@@ -1,0 +1,55 @@
+{
+  "component": "team-capacity",
+  "controls": [
+    {
+      "id": "member",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Asta",
+          "label": "Asta",
+          "selected": false
+        },
+        {
+          "value": "Yuno",
+          "label": "Yuno",
+          "selected": false
+        },
+        {
+          "value": "Noelle",
+          "label": "Noelle",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "duty",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "1",
+          "label": "Sort notes (1)",
+          "selected": false
+        },
+        {
+          "value": "2",
+          "label": "Organize shelf (2)",
+          "selected": false
+        },
+        {
+          "value": "3",
+          "label": "Catalog books (3)",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "assign",
+      "tag": "button",
+      "attributes": {},
+      "label": "Assign duty"
+    }
+  ]
+}
