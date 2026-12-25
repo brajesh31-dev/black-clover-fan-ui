@@ -1,0 +1,17 @@
+{
+  "slug": "supply-batches",
+  "title": "Supply Batches",
+  "category": "Guild ledger",
+  "description": "Split a fictional shipment into full crates of chosen capacity and a remainder, showing every modeled crate and exact total.",
+  "package": "@brajesh31-dev/clover-supply-batches",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "supply-batches.css",
+  "script": "supply-batches.js",
+  "art": "assets/supply-batches.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
