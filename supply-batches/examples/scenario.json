@@ -1,0 +1,16 @@
+{
+  "component": "supply-batches",
+  "title": "Supply Batches",
+  "description": "Initial 26 tokens at capacity eight means three full and two remainder. Set capacity five for five full and one remainder. Select a divisible combination to see no partial crate.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#capacity",
+      "value": "5"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "5 full · 1 remainder"
+  }
+}
