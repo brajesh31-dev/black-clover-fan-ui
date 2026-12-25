@@ -1,0 +1,27 @@
+{
+  "component": "dice-distribution",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "bars",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "total",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
