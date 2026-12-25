@@ -1,0 +1,16 @@
+{
+  "component": "spiral-page",
+  "title": "Spiral Page",
+  "description": "Choose five turns and compare curve and numeric length; increasing radius stretches every sampled position from center. Export contains the actual line path, not an image.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#turns",
+      "value": "5"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "5 TURNS"
+  }
+}
