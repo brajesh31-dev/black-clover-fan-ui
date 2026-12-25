@@ -1,0 +1,53 @@
+{
+  "component": "rosette-geometry",
+  "controls": [
+    {
+      "id": "n",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "5",
+        "max": "12",
+        "value": "6"
+      }
+    },
+    {
+      "id": "color",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#3c7754",
+          "label": "Emerald",
+          "selected": false
+        },
+        {
+          "value": "#a78d4e",
+          "label": "Gold",
+          "selected": false
+        },
+        {
+          "value": "#5b6d88",
+          "label": "Slate",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "gap",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "8",
+        "max": "35",
+        "value": "18"
+      }
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Export rosette"
+    }
+  ]
+}
