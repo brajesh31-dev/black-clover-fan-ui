@@ -1,0 +1,17 @@
+{
+  "slug": "reading-estimate",
+  "title": "Reading Estimate",
+  "category": "Library desk",
+  "description": "Calculate a fictional grimoire reading estimate from pages and a chosen model pages-per-hour rate; compare total and remaining time.",
+  "package": "@brajesh31-dev/clover-reading-estimate",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "reading-estimate.css",
+  "script": "reading-estimate.js",
+  "art": "assets/reading-estimate.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
