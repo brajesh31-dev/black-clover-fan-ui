@@ -1,0 +1,37 @@
+{
+  "component": "page-margins",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "sheet",
+      "tag": "svg",
+      "attributes": {}
+    },
+    {
+      "id": "outer",
+      "tag": "rect",
+      "attributes": {}
+    },
+    {
+      "id": "inner",
+      "tag": "rect",
+      "attributes": {}
+    },
+    {
+      "id": "area",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
