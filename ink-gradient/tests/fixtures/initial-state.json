@@ -1,0 +1,22 @@
+{
+  "component": "ink-gradient",
+  "controlDefaults": {
+    "a": {
+      "type": "color",
+      "value": "#265d43"
+    },
+    "b": {
+      "type": "color",
+      "value": "#c0a45a"
+    },
+    "n": {
+      "type": "range",
+      "min": "2",
+      "max": "8",
+      "value": "5"
+    },
+    "swap": {},
+    "save": {}
+  },
+  "stateDescription": "RGB endpoint hex strings are split into bytes. For n swatches sample i/(n−1) and round each interpolated channel. Swapping endpoints reverses swatch sequence exactly."
+}
