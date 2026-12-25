@@ -1,0 +1,31 @@
+{
+  "component": "dice-distribution",
+  "controls": [
+    {
+      "id": "a",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "2",
+        "max": "8",
+        "value": "6"
+      }
+    },
+    {
+      "id": "b",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "2",
+        "max": "8",
+        "value": "6"
+      }
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Export combinations"
+    }
+  ]
+}
