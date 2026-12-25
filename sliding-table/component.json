@@ -1,0 +1,17 @@
+{
+  "slug": "sliding-table",
+  "title": "Sliding Table",
+  "category": "Puzzle salon",
+  "description": "Slide adjacent numbered tiles into the empty space of a solvable sample puzzle; detect solved order and undo legal moves.",
+  "package": "@brajesh31-dev/clover-sliding-table",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "sliding-table.css",
+  "script": "sliding-table.js",
+  "art": "assets/sliding-table.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
