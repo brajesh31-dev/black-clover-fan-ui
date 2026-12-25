@@ -1,0 +1,8 @@
+{
+  "component": "constellation-sequence",
+  "controlDefaults": {
+    "start": {},
+    "reset": {}
+  },
+  "stateDescription": "A fixed four-symbol sequence Moon, Leaf, Star, Moon is visible in study mode. Recall mode hides unreproduced symbols; correct input appends, mismatch sets failure and disables further choices. Reset clears entered state."
+}
