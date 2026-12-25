@@ -1,0 +1,27 @@
+{
+  "component": "scroll-catalog",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "scrolls",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "detail",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
