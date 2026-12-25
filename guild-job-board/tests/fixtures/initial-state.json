@@ -1,0 +1,8 @@
+{
+  "component": "guild-job-board",
+  "controlDefaults": {
+    "undo": {},
+    "reset": {}
+  },
+  "stateDescription": "Four fixed errands each hold an integer stage: waiting, active or complete. A click advances one non-completed item; snapshots preserve the full prior job state. Completed actions are disabled."
+}
