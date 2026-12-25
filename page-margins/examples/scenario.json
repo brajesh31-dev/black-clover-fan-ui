@@ -1,0 +1,26 @@
+{
+  "component": "page-margins",
+  "title": "Page Margins",
+  "description": "Set width 200, ratio one and margin fifteen. Inner measures 170 by 170, area 28900. Increase margin as allowed and inspect remaining area.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#width",
+      "value": "200"
+    },
+    {
+      "kind": "value",
+      "selector": "#ratio",
+      "value": "1"
+    },
+    {
+      "kind": "value",
+      "selector": "#margin",
+      "value": "15"
+    }
+  ],
+  "expected": {
+    "selector": "#area",
+    "text": "170.0 × 170.0 · 28900.0 model square units"
+  }
+}
