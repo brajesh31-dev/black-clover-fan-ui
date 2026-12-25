@@ -1,0 +1,17 @@
+{
+  "slug": "garden-fountain",
+  "title": "Garden Fountain",
+  "category": "Grimoire geometry",
+  "description": "Create purely decorative fountain arcs in a mathematical SVG model, varying the number and height of symmetric curves and exporting the layout.",
+  "package": "@brajesh31-dev/clover-garden-fountain",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "garden-fountain.css",
+  "script": "garden-fountain.js",
+  "art": "assets/garden-fountain.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
