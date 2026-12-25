@@ -1,0 +1,17 @@
+{
+  "component": "constellation-sequence",
+  "controls": [
+    {
+      "id": "start",
+      "tag": "button",
+      "attributes": {},
+      "label": "Hide and begin"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Show sequence"
+    }
+  ]
+}
