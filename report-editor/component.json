@@ -1,0 +1,17 @@
+{
+  "slug": "report-editor",
+  "title": "Report Editor",
+  "category": "Guild ledger",
+  "description": "Write a fictional guild report with live word and character counts, a model length limit, and a downloadable plain-text report.",
+  "package": "@brajesh31-dev/clover-report-editor",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "report-editor.css",
+  "script": "report-editor.js",
+  "art": "assets/report-editor.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
