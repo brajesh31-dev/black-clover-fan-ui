@@ -1,0 +1,17 @@
+{
+  "slug": "registration-ledger",
+  "title": "Registration Ledger",
+  "category": "Guild ledger",
+  "description": "Register fictional guild readers with normalized unique identifiers, reject duplicates, remove and restore records, and export the ledger.",
+  "package": "@brajesh31-dev/clover-registration-ledger",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "registration-ledger.css",
+  "script": "registration-ledger.js",
+  "art": "assets/registration-ledger.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
