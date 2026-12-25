@@ -1,0 +1,27 @@
+{
+  "component": "reading-estimate",
+  "controlDefaults": {
+    "pages": {
+      "type": "range",
+      "min": "20",
+      "max": "240",
+      "step": "10",
+      "value": "120"
+    },
+    "done": {
+      "type": "range",
+      "min": "0",
+      "max": "120",
+      "value": "30"
+    },
+    "rate": {
+      "type": "range",
+      "min": "5",
+      "max": "60",
+      "step": "5",
+      "value": "30"
+    },
+    "reset": {}
+  },
+  "stateDescription": "Total pages set the completed range maximum. Remaining and total durations divide page counts by a selected positive rate. Progress percentage rounds completed divided by total."
+}
