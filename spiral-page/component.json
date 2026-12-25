@@ -1,0 +1,17 @@
+{
+  "slug": "spiral-page",
+  "title": "Spiral Page",
+  "category": "Grimoire geometry",
+  "description": "Draw an illustrative Archimedean spiral using turn count and radial extent; export the exact geometric path SVG.",
+  "package": "@brajesh31-dev/clover-spiral-page",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "spiral-page.css",
+  "script": "spiral-page.js",
+  "art": "assets/spiral-page.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
