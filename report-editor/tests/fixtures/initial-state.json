@@ -1,0 +1,15 @@
+{
+  "component": "report-editor",
+  "controlDefaults": {
+    "title": {
+      "maxlength": "50",
+      "value": "Library report"
+    },
+    "body": {
+      "maxlength": "240"
+    },
+    "save": {},
+    "clear": {}
+  },
+  "stateDescription": "Title and body are projected into text nodes. Trimmed nonempty body splits on whitespace to count words; JavaScript string length supplies code-unit count. Native maxlength controls ordinary text entry."
+}
