@@ -1,0 +1,19 @@
+{
+  "component": "knot-lattice",
+  "title": "Knot Lattice",
+  "description": "Select A–B then A–C. A degree becomes two, B and C degree one; odd list becomes B, C. Clear restores an all-even zero-degree graph.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "A–B"
+    },
+    {
+      "kind": "named",
+      "selector": "A–C"
+    }
+  ],
+  "expected": {
+    "selector": "#odd",
+    "text": "Odd degree: B, C"
+  }
+}
