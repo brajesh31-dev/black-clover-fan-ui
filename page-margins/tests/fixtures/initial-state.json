@@ -1,0 +1,21 @@
+{
+  "component": "page-margins",
+  "controlDefaults": {
+    "width": {
+      "type": "range",
+      "min": "80",
+      "max": "240",
+      "step": "10",
+      "value": "160"
+    },
+    "ratio": {},
+    "margin": {
+      "type": "range",
+      "min": "0",
+      "max": "30",
+      "value": "10"
+    },
+    "reset": {}
+  },
+  "stateDescription": "Width and ratio compute height. Margin bounds to half each dimension and inner width/height are nonnegative. Scaled SVG projects both rectangles and area is exact model product."
+}
