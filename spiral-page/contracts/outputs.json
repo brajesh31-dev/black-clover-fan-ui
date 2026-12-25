@@ -1,0 +1,32 @@
+{
+  "component": "spiral-page",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "spiral",
+      "tag": "svg",
+      "attributes": {}
+    },
+    {
+      "id": "curve",
+      "tag": "path",
+      "attributes": {}
+    },
+    {
+      "id": "length",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
