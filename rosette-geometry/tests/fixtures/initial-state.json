@@ -1,0 +1,20 @@
+{
+  "component": "rosette-geometry",
+  "controlDefaults": {
+    "n": {
+      "type": "range",
+      "min": "5",
+      "max": "12",
+      "value": "6"
+    },
+    "color": {},
+    "gap": {
+      "type": "range",
+      "min": "8",
+      "max": "35",
+      "value": "18"
+    },
+    "save": {}
+  },
+  "stateDescription": "An SVG creates n identical ellipses rotated by multiples of 360/n about center 140,140. Color changes petal fill and gap changes central circle radius independently."
+}
