@@ -1,0 +1,21 @@
+{
+  "component": "dice-distribution",
+  "title": "Dice Distribution",
+  "description": "Set side counts three and four for twelve combinations. Sum four has frequency three. Compare shape against the six-by-six baseline; no random draws or stakes are involved.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#a",
+      "value": "3"
+    },
+    {
+      "kind": "value",
+      "selector": "#b",
+      "value": "4"
+    }
+  ],
+  "expected": {
+    "selector": "#total",
+    "text": "12 equally likely model combinations"
+  }
+}
