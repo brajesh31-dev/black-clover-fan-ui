@@ -1,0 +1,21 @@
+{
+  "component": "bookmark-print",
+  "title": "Bookmark Print",
+  "description": "Type YN and select Circle. Three circles appear with uppercase initials YN. Select leaf or diamond to change motif without changing ribbon or text.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#name",
+      "value": "YN"
+    },
+    {
+      "kind": "value",
+      "selector": "#shape",
+      "value": "Circle"
+    }
+  ],
+  "expected": {
+    "selector": "#initial",
+    "text": "YN"
+  }
+}
