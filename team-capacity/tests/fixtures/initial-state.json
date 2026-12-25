@@ -1,0 +1,9 @@
+{
+  "component": "team-capacity",
+  "controlDefaults": {
+    "member": {},
+    "duty": {},
+    "assign": {}
+  },
+  "stateDescription": "Each of three fictional members has capacity four weighted points. Individual arrays hold selected duty names/weights; total sums actual loads and the assignment refuses any proposed excess."
+}
