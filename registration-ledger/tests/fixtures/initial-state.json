@@ -1,0 +1,17 @@
+{
+  "component": "registration-ledger",
+  "controlDefaults": {
+    "name": {
+      "value": "Asta",
+      "maxlength": "35"
+    },
+    "code": {
+      "value": "GC-101",
+      "maxlength": "15"
+    },
+    "add": {},
+    "undo": {},
+    "save": {}
+  },
+  "stateDescription": "Records store display name and trimmed uppercase code, restricted to letters, digits and hyphens. Codes must be unique; remove keeps an object in history and restore refuses a conflicting duplicate."
+}
