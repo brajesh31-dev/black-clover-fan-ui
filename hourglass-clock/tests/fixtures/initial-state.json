@@ -1,0 +1,10 @@
+{
+  "component": "hourglass-clock",
+  "controlDefaults": {
+    "duration": {},
+    "start": {},
+    "pause": {},
+    "reset": {}
+  },
+  "stateDescription": "Remaining milliseconds and a nullable deadline use monotonic performance.now; each 50 ms tick recomputes remaining from the deadline. Pause freezes remaining value, reset uses selected duration. Duration is disabled while running."
+}
