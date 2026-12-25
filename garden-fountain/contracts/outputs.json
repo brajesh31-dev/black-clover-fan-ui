@@ -1,0 +1,27 @@
+{
+  "component": "garden-fountain",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "fountain",
+      "tag": "svg",
+      "attributes": {}
+    },
+    {
+      "id": "arcs",
+      "tag": "g",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
