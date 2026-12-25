@@ -1,0 +1,15 @@
+{
+  "component": "letter-route",
+  "title": "Letter Route",
+  "description": "The default route Gate to Library is two hops. Close Gate–Hall to navigate via Garden and Study in three hops. Set destination Gate for a zero-hop route.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#closed"
+    }
+  ],
+  "expected": {
+    "selector": "#path",
+    "text": "Gate → Garden → Study → Library · 3 hops"
+  }
+}
