@@ -1,0 +1,15 @@
+{
+  "component": "merit-rank",
+  "controlDefaults": {
+    "points": {
+      "type": "range",
+      "min": "0",
+      "max": "100",
+      "value": "27"
+    },
+    "add": {},
+    "sub": {},
+    "reset": {}
+  },
+  "stateDescription": "Four threshold pairs start at 0,20,50,80. Current points find the last threshold met; progress is fraction of the current tier interval. Increment/decrement adjusts five points clamped to zero through 100."
+}
