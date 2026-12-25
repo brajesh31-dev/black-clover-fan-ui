@@ -1,0 +1,17 @@
+{
+  "slug": "guild-calendar",
+  "title": "Guild Calendar",
+  "category": "Guild operations",
+  "description": "Calculate actual ending time of a fictional meeting and detect overlap against fixed guild appointments.",
+  "package": "@brajesh31-dev/clover-guild-calendar",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "guild-calendar.css",
+  "script": "guild-calendar.js",
+  "art": "assets/guild-calendar.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
