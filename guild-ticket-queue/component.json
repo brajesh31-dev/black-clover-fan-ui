@@ -1,0 +1,17 @@
+{
+  "slug": "guild-ticket-queue",
+  "title": "Guild Ticket Queue",
+  "category": "Guild operations",
+  "description": "Issue fictional priority tickets and call the next ticket by priority then arrival time; undo the last call.",
+  "package": "@brajesh31-dev/clover-guild-ticket-queue",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "guild-ticket-queue.css",
+  "script": "guild-ticket-queue.js",
+  "art": "assets/guild-ticket-queue.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
