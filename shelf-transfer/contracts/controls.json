@@ -1,0 +1,33 @@
+{
+  "component": "shelf-transfer",
+  "controls": [
+    {
+      "id": "units",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "5",
+        "value": "2"
+      }
+    },
+    {
+      "id": "right",
+      "tag": "button",
+      "attributes": {},
+      "label": "Move to east shelf"
+    },
+    {
+      "id": "left",
+      "tag": "button",
+      "attributes": {},
+      "label": "Move to west shelf"
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo transfer"
+    }
+  ]
+}
