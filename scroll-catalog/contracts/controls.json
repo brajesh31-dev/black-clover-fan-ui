@@ -1,0 +1,57 @@
+{
+  "component": "scroll-catalog",
+  "controls": [
+    {
+      "id": "query",
+      "tag": "input",
+      "attributes": {
+        "type": "search"
+      }
+    },
+    {
+      "id": "shelf",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "All",
+          "label": "All",
+          "selected": false
+        },
+        {
+          "value": "East",
+          "label": "East",
+          "selected": false
+        },
+        {
+          "value": "West",
+          "label": "West",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "title",
+          "label": "Title",
+          "selected": false
+        },
+        {
+          "value": "pages",
+          "label": "Pages",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "clear",
+      "tag": "button",
+      "attributes": {},
+      "label": "Clear view"
+    }
+  ]
+}
