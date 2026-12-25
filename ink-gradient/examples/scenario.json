@@ -1,0 +1,26 @@
+{
+  "component": "ink-gradient",
+  "title": "Ink Gradient",
+  "description": "Set black and white with three swatches. Middle becomes #808080. Swap and check reversed order with unchanged midpoint. More swatches produce different intermediate steps.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#a",
+      "value": "#000000"
+    },
+    {
+      "kind": "value",
+      "selector": "#b",
+      "value": "#ffffff"
+    },
+    {
+      "kind": "value",
+      "selector": "#n",
+      "value": "3"
+    }
+  ],
+  "expected": {
+    "selector": "#values",
+    "text": "#000000#808080#FFFFFF"
+  }
+}
