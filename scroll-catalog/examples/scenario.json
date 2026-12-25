@@ -1,0 +1,25 @@
+{
+  "component": "scroll-catalog",
+  "title": "Scroll Catalog",
+  "description": "Select East and pages: Ink studies, Garden record, Paper patterns. Open Garden record for 21 pages. Clear restores filters and detail prompt.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#shelf",
+      "value": "East"
+    },
+    {
+      "kind": "value",
+      "selector": "#order",
+      "value": "pages"
+    },
+    {
+      "kind": "named",
+      "selector": "Garden record"
+    }
+  ],
+  "expected": {
+    "selector": "#detail",
+    "text": "Garden record · East shelf · 21 pages"
+  }
+}
