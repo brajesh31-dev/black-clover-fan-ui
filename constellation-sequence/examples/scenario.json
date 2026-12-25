@@ -1,0 +1,31 @@
+{
+  "component": "constellation-sequence",
+  "title": "Constellation Sequence",
+  "description": "Start and choose Leaf to get mismatch, then reset. Start again and choose Moon, Leaf, Star, Moon, completing all four items.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#start"
+    },
+    {
+      "kind": "named",
+      "selector": "Moon"
+    },
+    {
+      "kind": "named",
+      "selector": "Leaf"
+    },
+    {
+      "kind": "named",
+      "selector": "Star"
+    },
+    {
+      "kind": "named",
+      "selector": "Moon"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "Sequence complete!"
+  }
+}
