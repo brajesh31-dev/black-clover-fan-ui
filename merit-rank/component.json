@@ -1,0 +1,17 @@
+{
+  "slug": "merit-rank",
+  "title": "Merit Rank",
+  "category": "Guild ledger",
+  "description": "Explore fictional guild membership tiers from model merit points, with actual threshold progress and reversible adjustments.",
+  "package": "@brajesh31-dev/clover-merit-rank",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "merit-rank.css",
+  "script": "merit-rank.js",
+  "art": "assets/merit-rank.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
