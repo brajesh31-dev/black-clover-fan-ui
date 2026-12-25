@@ -1,0 +1,17 @@
+{
+  "slug": "scroll-catalog",
+  "title": "Scroll Catalog",
+  "category": "Library desk",
+  "description": "Search and filter a fictional collection of scrolls, sort by page count or title, and open a record to read its metadata.",
+  "package": "@brajesh31-dev/clover-scroll-catalog",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "scroll-catalog.css",
+  "script": "scroll-catalog.js",
+  "art": "assets/scroll-catalog.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
