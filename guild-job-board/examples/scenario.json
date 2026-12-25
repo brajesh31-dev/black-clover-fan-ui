@@ -1,0 +1,19 @@
+{
+  "component": "guild-job-board",
+  "title": "Guild Job Board",
+  "description": "Select Sort books twice to move it from Waiting to Active and then Complete. Completion rises from one to two of four. Undo reverses the most recent stage only. Reset restores the original columns.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Sort books"
+    },
+    {
+      "kind": "named",
+      "selector": "Sort books"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2/4 COMPLETE"
+  }
+}
