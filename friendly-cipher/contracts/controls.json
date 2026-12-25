@@ -1,0 +1,51 @@
+{
+  "component": "friendly-cipher",
+  "controls": [
+    {
+      "id": "input",
+      "tag": "textarea",
+      "attributes": {
+        "maxlength": "180"
+      }
+    },
+    {
+      "id": "shift",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "25",
+        "value": "3"
+      }
+    },
+    {
+      "id": "mode",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Encode",
+          "label": "Encode",
+          "selected": false
+        },
+        {
+          "value": "Decode",
+          "label": "Decode",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "reverse",
+      "tag": "button",
+      "attributes": {},
+      "label": "Use output and reverse"
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Download note"
+    }
+  ]
+}
