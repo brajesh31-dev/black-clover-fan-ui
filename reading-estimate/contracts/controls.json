@@ -1,0 +1,43 @@
+{
+  "component": "reading-estimate",
+  "controls": [
+    {
+      "id": "pages",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "20",
+        "max": "240",
+        "step": "10",
+        "value": "120"
+      }
+    },
+    {
+      "id": "done",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "120",
+        "value": "30"
+      }
+    },
+    {
+      "id": "rate",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "5",
+        "max": "60",
+        "step": "5",
+        "value": "30"
+      }
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Restore sample"
+    }
+  ]
+}
