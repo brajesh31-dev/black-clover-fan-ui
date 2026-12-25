@@ -1,0 +1,17 @@
+{
+  "slug": "guild-job-board",
+  "title": "Guild Job Board",
+  "category": "Guild operations",
+  "description": "Move fictional peaceful guild errands through waiting, active and completed workflow columns; undo the most recent change.",
+  "package": "@brajesh31-dev/clover-guild-job-board",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "guild-job-board.css",
+  "script": "guild-job-board.js",
+  "art": "assets/guild-job-board.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
