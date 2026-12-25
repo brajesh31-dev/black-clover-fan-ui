@@ -1,0 +1,17 @@
+{
+  "slug": "constellation-sequence",
+  "title": "Constellation Sequence",
+  "category": "Puzzle salon",
+  "description": "Study a fixed sequence of fictional star symbols, hide it, and reproduce the order with immediate progress and mismatch feedback.",
+  "package": "@brajesh31-dev/clover-constellation-sequence",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "constellation-sequence.css",
+  "script": "constellation-sequence.js",
+  "art": "assets/constellation-sequence.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
