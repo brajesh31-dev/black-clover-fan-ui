@@ -1,0 +1,17 @@
+{
+  "slug": "team-capacity",
+  "title": "Team Capacity",
+  "category": "Guild operations",
+  "description": "Assign harmless fictional guild duties to members with weighted workload capacity, rejecting over-allocation and releasing duties.",
+  "package": "@brajesh31-dev/clover-team-capacity",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "team-capacity.css",
+  "script": "team-capacity.js",
+  "art": "assets/team-capacity.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
