@@ -15,15 +15,15 @@ npm install --offline ./brajesh31-dev-clover-shelf-transfer-0.1.0.tgz --ignore-s
 
 ### Separate v0.1.1 distribution boundary
 
-Historical v0.1.0 artifacts and illustrated source archives remain unchanged. The separate planned v0.1.1 preview contains exact eligible original JS/CSS and existing vetted type-only DOM declarations, software notices and package metadata. It contains no HTML, artwork, neutral SVG replacement, named fixtures, examples or applications. Consumers supply compatible authorized DOM markup; type declarations do not create runtime module exports.
+Historical v0.1.0 artifacts and illustrated source archives remain unchanged. The separate verified v0.1.1 preview contains exact eligible original JS/CSS and existing vetted type-only DOM declarations, software notices and package metadata. It contains no HTML, artwork, neutral SVG replacement, named fixtures, examples or applications. Consumers supply compatible authorized DOM markup; type declarations do not create runtime module exports.
 
-After the eligible v0.1.1 GitHub Packages artifact is actually published and registry authentication/visibility verified, the conditional command is:
+The eligible v0.1.1 GitHub Packages artifact is verified public; after registry authentication, run:
 
 ```sh
 npm install @brajesh31-dev/clover-shelf-transfer@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-No current v0.1.1 registry availability is asserted. Public npm preparation is separate and actual npmjs.org submission is deferred.
+GitHub Packages v0.1.1 availability is verified. Public npm preparation is separate and actual npmjs.org submission is deferred.
 
 ### Real interaction integration
 
