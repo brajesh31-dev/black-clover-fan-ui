@@ -12,6 +12,10 @@ Compose a purely decorative botanical rosette using petals, color and central ga
 
 An SVG creates n identical ellipses rotated by multiples of 360/n about center 140,140. Color changes petal fill and gap changes central circle radius independently.
 
+## Source-specific state boundary
+
+Count range5–12 determines ellipse count and rotations around 140,140, color is a native fixed option select, gap8–35 is central circle radius not literal annular measurement. Export serializes current original generated SVG outerHTML as rosette.svg, not an official emblem or separate source art asset.
+
 ## Worked practice
 
 Choose nine petals and gap thirty; nine ellipse elements appear and center radius is 30. Change ink without changing count, or vary gap while retaining rotation geometry.
@@ -37,17 +41,21 @@ Serve the entire edition using a local HTTP server:
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open `rosette-geometry/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+Open `rosette-geometry/examples/index.html` in that origin. To pack from the historical illustrated source checkout and install the existing local archive offline (not the v0.1.1 code-only preview):
 
 ```sh
 npm pack ./rosette-geometry --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-clover-rosette-geometry-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+### Separate v0.1.1 distribution boundary
+
+Historical v0.1.0 artifacts and illustrated source archives remain unchanged. The separate planned v0.1.1 preview contains exact eligible original JS/CSS and existing vetted type-only DOM declarations, software notices and package metadata. It contains no HTML, artwork, neutral SVG replacement, named fixtures, examples or applications. Consumers supply compatible authorized DOM markup; type declarations do not create runtime module exports.
+
+After the eligible v0.1.1 GitHub Packages artifact is actually published and registry authentication/visibility verified, the conditional command is:
 
 ```sh
-npm install @brajesh31-dev/clover-rosette-geometry@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/clover-rosette-geometry@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+No current v0.1.1 registry availability is asserted. Public npm preparation is separate and actual npmjs.org submission is deferred.
