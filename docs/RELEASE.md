@@ -1,15 +1,15 @@
 # Release preservation and candidate boundaries
 
-The historical v0.1.0 neutral-geometry/HTML package/release design must be preserved without modification. Do not overwrite earlier versions or reinterpret historical tests as proof for a different format. Proposed v0.1.1 original-code-only archives are deferred, and no new verified release or registry submission is claimed.
+The historical v0.1.0 neutral-geometry/HTML package/release design must be preserved without modification. Do not overwrite earlier versions or reinterpret historical tests as proof for a different format. Verified v0.1.1 original-code-only archives are published on GitHub; public npm submission remains deferred.
 
-## Proposed scope
+## Verified scope
 
 - Retain all 25 source gallery controls and 26 original source illustration assets.
 - Hold Registration Ledger and Team Capacity source-only because of named franchise character records.
-- 23 eligible technical candidates plus one umbrella, totaling 24 candidate artifacts, require exact rights and content review.
+- 23 eligible controls plus one umbrella, totaling 24 GitHub artifacts, passed exact rights and content review.
 - Include original audited JS/CSS bytes, existing type-only declarations, approved code-focused docs/license and necessary metadata only.
 - Exclude HTML, source art, neutral replacement SVGs, examples, named-character held runtimes and franchise data.
-- Actual npm staging, authentication, registry polling, publication and new release actions remain deferred.
+- Actual public npm staging, authentication, registry polling and publication remain deferred.
 
 The old neutral stage/publisher scripts describe the historical edition; do not invoke them as v0.1.1 evidence. Future offline scope variants are local preparation and verification only. They do not authorize registry operations.
 
@@ -35,3 +35,7 @@ Record exact source revision, candidate count, held paths, archive checksums and
 ## Exact-source original-code GitHub preview
 
 The revised manual workflow requires the exact verified main SHA, source, archive and gallery gates. After actual CodeQL review, it may publish the 23 eligible independent original-code packages and umbrella to GitHub Packages as separate v0.1.1 named previews with exact tarball, evidence JSON and checksum attachments. Historical v0.1.0 releases and registry versions are preserved. No actual public npm staging or submission is performed.
+
+## Verified publication
+
+[Distribution inventory](STAGING-INVENTORY.md) records exact public package histories, release attachments and independent tests. The new GitHub publication is verified; public npm submissions remain deferred.
