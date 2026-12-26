@@ -12,6 +12,10 @@ Choose adjacent Tile 7 then Tile 8 to solve; result becomes Solved! Undo returns
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+The permutation is fixed on Reset, not randomized; blank and nonadjacent tiles remain native disabled controls. Solved also disables further tile moves, but Undo can restore preceding board snapshot and Reset reopens original puzzle. The raw click callback assumes a legal enabled tile; do not bypass disabled state. Buttons rebuilt on every redraw without explicit focus restoration.
+
 ### Input targets
 
 - `#undo` — button ; declared attributes {}
