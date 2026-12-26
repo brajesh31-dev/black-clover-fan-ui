@@ -12,6 +12,10 @@ Set five pairs for ten model arcs. Change height to 130; curve path coordinates 
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Each arc is a quadratic Bézier curve with chosen height determining its control-point y coordinate, not necessarily actual curve apex or physical water height. Endpoints fixed y202 and symmetric x spacing. Exactly two arcs per pair; SVG source describes decorative vector geometry only, not fluid flow, pump settings or material construction. Existing SVG export uses current original fountain host markup, no independent raster art included; not executed in this review.
+
 ### Input targets
 
 - `#pairs` — input range; declared attributes {"type": "range", "min": "1", "max": "5", "value": "3"}
