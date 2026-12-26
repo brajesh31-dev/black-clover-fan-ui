@@ -12,6 +12,10 @@ Default remaining model time is three hours. Set completed to sixty for 50% READ
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Reducing total pages updates the native completed-page range maximum before reading its current value; the browser range behavior normalizes that value into the new bound. The source does not maintain a separate saved page count to recover after increasing total again. Durations display two decimals in model hours, not actual reading speed advice or time estimates for a person.
+
 ### Input targets
 
 - `#pages` — input range; declared attributes {"type": "range", "min": "20", "max": "240", "step": "10", "value": "120"}
