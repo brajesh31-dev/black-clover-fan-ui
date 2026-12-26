@@ -95,4 +95,4 @@ For each chosen pair index and direction, the program constructs a quadratic dec
 
 ## Original-code consumer boundary
 
-Existing declarations describe native selector/fixture shapes, not exported JavaScript runtime APIs. Team Capacity and Registration Ledger retain named-character examples in the source only; the deferred candidate omits those runtimes along with markup/art/examples. Remaining original code requires compatible host DOM and actual installed-runtime checks. The gallery and its fixtures stay source-side. Do not confuse a source iframe with co-located component mounting or a complete code-only app.
+Existing declarations describe native selector/fixture shapes, not exported JavaScript runtime APIs. Team Capacity and Registration Ledger retain named-character examples in the source only; the verified edition omits those runtimes along with markup/art/examples. Remaining original code requires compatible host DOM and actual installed-runtime checks. The gallery and its fixtures stay source-side. Do not confuse a source iframe with co-located component mounting or a complete code-only app.
