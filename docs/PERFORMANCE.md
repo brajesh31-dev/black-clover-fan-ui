@@ -75,4 +75,4 @@ For each chosen pair index and direction, the program constructs a quadratic dec
 
 ## Source versus installed performance
 
-The source gallery's embedded illustrations and standalone document size are distinct from a proposed JS/CSS-only archive with host-owned markup. Do not claim reduced payload or faster runtime by omitting source-only controls or missing required assets. Compare equivalent original code interactions in separately authorized fixtures and verify installed runtime bytes. Historical neutral HTML/art size is not a benchmark for proposed v0.1.1.
+The source gallery's embedded illustrations and standalone document size are distinct from a proposed JS/CSS-only archive with host-owned markup. Do not claim reduced payload or faster runtime by omitting source-only controls or missing required assets. Compare equivalent original code interactions in separately authorized fixtures and verify installed runtime bytes. Historical neutral HTML/art size is not a benchmark for verified v0.1.1.
