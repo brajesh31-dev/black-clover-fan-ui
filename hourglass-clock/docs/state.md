@@ -12,6 +12,10 @@ Choose 20 seconds; display 20.0 s. Start for RUNNING, pause for PAUSED / READY, 
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+An original setInterval(tick,50) starts once at script initialization and continues even when paused/ready/completed; display time itself only advances while deadline non-null. It does not play a sound or send notification. After completion Start is disabled; Reset or changing duration restores full selected time. Duration changes reset countdown rather than preserving elapsed fraction. Background throttling may postpone UI frames, deadline calculation catches up on next tick; not a guaranteed alarm or safety-critical timer.
+
 ### Input targets
 
 - `#duration` — select ; options 10, 20, 30
