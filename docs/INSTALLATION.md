@@ -10,15 +10,19 @@ Open http://127.0.0.1:8080/. Use category filter, chapter search or the standalo
 
 Try [Guild Job Board](../guild-job-board/index.html): choose Sort books twice to advance its fictional errand state and observe the updated count, then Undo. Its local workflow is independent of the other chapters. Registration Ledger and Team Capacity remain available in the illustrated source but held from proposed code distribution due to named character records.
 
-## Historical and proposed archive paths
+## Historical and verified archive paths
 
-Historical v0.1.0 used neutral geometry and HTML under the prior package design. Preserve existing release and package versions; do not assume that package is the proposed new format. Deferred v0.1.1 candidate includes reviewed original JS/CSS, audited existing type-only declarations, code-focused docs/license and necessary metadata only. No HTML, source or neutral artwork, examples or unreviewed franchise data. Two held runtimes are excluded, leaving 23 candidate controls plus umbrella subject to exact review.
+Historical v0.1.0 used neutral geometry and HTML under the prior package design. Preserve existing release and package versions; do not assume that package is the proposed new format. Verified v0.1.1 candidate includes reviewed original JS/CSS, audited existing type-only declarations, code-focused docs/license and necessary metadata only. No HTML, source or neutral artwork, examples or unreviewed franchise data. Two held runtimes are excluded, leaving 23 candidate controls plus umbrella subject to exact review.
 
-Actual npm staging, registry polling, login, submission and new publication are deferred. Only when a specific approved code-only local archive exists, install the actual verified file into a clean separate consumer folder with scripts disabled:
+Public npm staging, registry polling, login and submission remain deferred. Download a specific verified GitHub release archive and install its actual file into a clean separate consumer folder with scripts disabled:
 
     npm install --offline --ignore-scripts /path/to/reviewed-code-only-archive.tgz
 
-This placeholder is not an existing path or authorization to stage today. Do not guess registry version availability or login to investigate a deferred package.
+Use the actual file from the [verified distribution inventory](STAGING-INVENTORY.md). To install the verified GitHub umbrella with authorized registry authentication, use:
+
+    npm install @brajesh31-dev/black-clover-fan-ui@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
+
+Individual commands appear in each eligible independent chapter guide. Public npm submission remains deferred.
 
 ## Host-owned compatible markup
 
@@ -34,6 +38,6 @@ Verify installed native controls using exact installed script/style paths and co
 - Example fixture fails: use loopback HTTP, not file URI, and inspect the actual JSON/target selector.
 - Native control inert: inspect unique IDs, native input/change/click behavior, script load order and disabled constraints.
 - Missing art from original-code package: intentional; host owns presentation.
-- Candidate registry version unavailable: expected until verified; use authorized source, avoid login or alternate registries.
+- If GitHub Packages is inaccessible, use an exact reviewed release archive or authorized source; public npm submissions remain deferred.
 
 See [architecture](ARCHITECTURE.md), [examples](EXAMPLES.md), [testing](TESTING.md) and [packages](PACKAGES.md). Existing development browser checks use locked tooling; unavailable browser verification remains pending, not passed.
