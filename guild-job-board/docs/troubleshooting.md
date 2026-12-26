@@ -6,6 +6,8 @@ The expected independent fixture result is 2/4 COMPLETE; inspect `#summary` afte
 
 **Host integration issue:** if standalone works but iframe does not, check local HTTP origin, relative paths and that fixture JSON loads. A value assignment alone does not dispatch an input/change event. Review actual control IDs in [API](../API.md).
 
-**Visual issue:** verify decode of the component WebP or neutral SVG replacement and actual scroll width. Do not remove labels, disabled states or focus outlines just to fit a layout. Named dynamic buttons are native and disabled at completion. Check focus after columns redraw and read the explicit complete count.
+**Visual issue:** for the illustrated source, verify decode of existing component WebP and actual scroll width. The separate v0.1.1 software-only preview omits HTML and artwork, including neutral SVG images; test compatible consumer-provided markup, native controls and actual CSS geometry. Do not remove labels, disabled states or focus outlines just to fit a layout. Named dynamic buttons are native and disabled at completion. Check focus after columns redraw and read the explicit complete count.
 
 **Local export limit:** Fictional errands only, no real staffing or work tracking service. Do not send any personal details or simulate actual service calls. Preserve exact test failure logs and viewport rather than changing assertions simply to get passing output.
+
+**Model-specific diagnosis:** The four completion stages are integer states 0/1/2; completed native buttons are disabled. Reset restores original job records and clears the entire undo history (not an undoable edit). Redraw replaces job buttons and can remove focus; verify current column rather than stale node references.
