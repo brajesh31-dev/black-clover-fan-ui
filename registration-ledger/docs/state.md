@@ -4,6 +4,8 @@ The original component owns a private browser closure. Its public boundary is th
 
 Records store display name and trimmed uppercase code, restricted to letters, digits and hyphens. Codes must be unique; remove keeps an object in history and restore refuses a conflicting duplicate.
 
+**State-lifecycle boundary:** Code normalization is trim + uppercase; accepts one or more A–Z/digits/hyphens (not a real identity or credential validator). Names need only nonempty and may repeat. Undo examines last removed record; if a newly added matching code conflicts, it leaves the undo stack intact and reports refusal rather than discarding history. Allowed restore appends to end, not original row position. JSON export preserves current array order with name/code, two-space indent/trailing newline. Avoid real personal identifiers.
+
 ### Observable baseline and scenario
 
 The [initial fixture](../tests/fixtures/initial-state.json) captures actual declared HTML attributes and the source model description. It is not a claim of a dynamically observed initial state. The [expected fixture](../tests/fixtures/expected-state.json) asserts the concrete sample target `#summary` and value 2 READERS.
