@@ -1,9 +1,37 @@
-# Code-only release and registry process
+# Release preservation and candidate boundaries
 
-Original illustrated source is private in npm package manifests. Use the staging tool in a fresh output directory; it produces independently installable neutral code-only archives, SHA256SUMS and packages.json including SHA512 integrity. Each archive must omit fan raster artwork. The original source and neutral staged UI both require actual browser checks before release.
+The historical v0.1.0 neutral-geometry/HTML package/release design must be preserved without modification. Do not overwrite earlier versions or reinterpret historical tests as proof for a different format. Proposed v0.1.1 original-code-only archives are deferred, and no new verified release or registry submission is claimed.
 
-The explicit manual GitHub Release workflow requires confirmation release-code-only on main, gates source contracts, security, locked audit and runtime/package QA, then creates a version tag without overwrite and uploads the 26 code-only tarballs plus checksums and manifest. GitHub automatically generated source archives may contain the existing fan artwork; only the explicit tarball attachments are the code-only distributions.
+## Proposed scope
 
-GitHub Packages publication requires manual confirmation publish-github-packages on main and user-approved scope, account quota and visibility. Publisher verifies exact archive integrity, refuses mismatching existing versions and targets only https://npm.pkg.github.com. Standard public runner use and actual billing must be verified. Never publish to npmjs.org, expose credentials or authorize purchases. Local packages and a passing static suite are not proof of publication.
+- Retain all 25 source gallery controls and 26 original source illustration assets.
+- Hold Registration Ledger and Team Capacity source-only because of named franchise character records.
+- 23 eligible technical candidates plus one umbrella, totaling 24 candidate artifacts, require exact rights and content review.
+- Include original audited JS/CSS bytes, existing type-only declarations, approved code-focused docs/license and necessary metadata only.
+- Exclude HTML, source art, neutral replacement SVGs, examples, named-character held runtimes and franchise data.
+- Actual npm staging, authentication, registry polling, publication and new release actions remain deferred.
 
-Review [installation](INSTALLATION.md), [dependency policy](DEPENDENCIES.md) and [test procedure](TESTING.md). Keep security protections intact.
+The old neutral stage/publisher scripts describe the historical edition; do not invoke them as v0.1.1 evidence. Future offline scope variants are local preparation and verification only. They do not authorize registry operations.
+
+## Evidence checklist
+
+| Gate | Evidence or stop condition |
+|---|---|
+| Source baseline | Exact reviewed commit, 25 source controls and art unchanged, maintain main only. |
+| Original-code scope | Reviewed runtime byte allowlist and valid license; held data/art excluded. |
+| Existing contracts | Accurate type-only declarations and native fixture semantics, not invented APIs. |
+| Archive identity | Exact allowed paths, version, package name, digest; no markup/art/examples. |
+| Consumer behavior | Actual installed JS/CSS request paths and verified response bytes, native actions using authorized separate fixture markup. Reject source fallback. |
+| Authorization and publication | Approved exact artifact/version/target, then observed release/package integrity and visibility if separately authorized. |
+
+Source browser tests, local full-source pack checks, historical neutral archive tests, future strict candidate verification and public deployment are separate forms of evidence. A local passing test or a workflow dispatch is not proof of new publication. If a browser, review, permission or artifact is pending, report that specific limitation without weakening verification or claiming success.
+
+## Historical preservation and documentation
+
+Keep prior versions/tags/assets immutable. Automatic GitHub source snapshots may include illustrated source at a tag; they are not original-code-only explicit package attachments. Candidate source and local fixture assets are separate from reusable runtime archive contents. Do not remove source artwork to force a distribution pass.
+
+Record exact source revision, candidate count, held paths, archive checksums and independently verified outcomes in release notes when appropriate. Do not invent dates, availability, advisory results, benchmark claims or package installations. Do not expose secrets or purchase or spend funds. See [package editions](PACKAGES.md), [installation](INSTALLATION.md), [testing](TESTING.md), [changelog](../CHANGELOG.md) and [security](../SECURITY.md).
+
+## Exact-source original-code GitHub preview
+
+The revised manual workflow requires the exact verified main SHA, source, archive and gallery gates. After actual CodeQL review, it may publish the 23 eligible independent original-code packages and umbrella to GitHub Packages as separate v0.1.1 named previews with exact tarball, evidence JSON and checksum attachments. Historical v0.1.0 releases and registry versions are preserved. No actual public npm staging or submission is performed.
