@@ -6,6 +6,8 @@ The expected independent fixture result is 3/12 POINTS; inspect `#summary` after
 
 **Host integration issue:** if standalone works but iframe does not, check local HTTP origin, relative paths and that fixture JSON loads. A value assignment alone does not dispatch an input/change event. Review actual control IDs in [API](../API.md).
 
-**Visual issue:** verify decode of the component WebP or neutral SVG replacement and actual scroll width. Do not remove labels, disabled states or focus outlines just to fit a layout. The member heading gives numeric load, and a status explains rejection. Dynamic release buttons identify member and current list index.
+**Visual issue:** for the illustrated source, verify decode of existing component WebP and actual scroll width. This chapter is held source-only for v0.1.1. Do not remove labels, disabled states or focus outlines just to fit a layout. The member heading gives numeric load, and a status explains rejection. Dynamic release buttons identify member and current list index.
 
 **Local export limit:** No real staffing, workload safety or resource scheduling. Do not send any personal details or simulate actual service calls. Preserve exact test failure logs and viewport rather than changing assertions simply to get passing output.
+
+**Model-specific diagnosis:** Original capacity is four per member, total12; same selected duty may be added repeatedly if it fits. Over-capacity returns without changing records. Release buttons use current list index and redraw; prior rejection text can persist after accepted assignments or releases. This is a toy points model, not workload advice or real named users.
