@@ -12,6 +12,10 @@ Select East and pages: Ink studies, Garden record, Paper patterns. Open Garden r
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Search is case-insensitive literal substring of title only; it does not trim query whitespace or search page counts/shelf text. Filtering or sorting rebuilds scroll buttons and does not clear #detail; previously selected detail can remain displayed even when its title is filtered out. Clear explicitly restores detail prompt and source defaults. The selected detail is not necessarily the current filtered result.
+
 ### Input targets
 
 - `#query` — input search; declared attributes {"type": "search"}
