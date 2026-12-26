@@ -12,6 +12,10 @@ Assign harmless fictional guild duties to members with weighted workload capacit
 
 Each of three fictional members has capacity four weighted points. Individual arrays hold selected duty names/weights; total sums actual loads and the assignment refuses any proposed excess.
 
+## Source-specific state boundary
+
+Original capacity is four per member, total12; same selected duty may be added repeatedly if it fits. Over-capacity returns without changing records. Release buttons use current list index and redraw; prior rejection text can persist after accepted assignments or releases. This is a toy points model, not workload advice or real named users.
+
 ## Worked practice
 
 Select duty weight three and assign to the original member. Total becomes 3/12 POINTS. Repeat to reject capacity excess. Release named duty to restore zero; other members remain unchanged.
@@ -37,17 +41,13 @@ Serve the entire edition using a local HTTP server:
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open `team-capacity/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+Open `team-capacity/examples/index.html` in that origin. To pack from the historical illustrated source checkout and install the existing local archive offline (not the v0.1.1 code-only preview):
 
 ```sh
 npm pack ./team-capacity --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-clover-team-capacity-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+### Separate v0.1.1 distribution boundary
 
-```sh
-npm install @brajesh31-dev/clover-team-capacity@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+The exact source JS hardcodes named franchise characters as member identities. It is held source-only from the new v0.1.1 distribution; no new code-only installation command is supplied. Preserve the illustrated source, existing named data, rights notices and historical v0.1.0 records unchanged. This does not retroactively change prior artifacts; no new v0.1.1 package is advertised. Public npm submission is deferred.
