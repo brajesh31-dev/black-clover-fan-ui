@@ -12,6 +12,6 @@ See [architecture](docs/ARCHITECTURE.md), [testing](docs/TESTING.md) and [releas
 
 ## Candidate integrity and peaceful model scope
 
-Preserve all 25 working source controls. Registration Ledger and Team Capacity contain named franchise data and remain source-only; do not copy their code into proposed v0.1.1. The new original-JS/CSS candidate excludes HTML, artwork, neutral replacements and examples, retains reviewed existing type declarations and approved code docs/license/metadata, and is deferred. Historical v0.1.0 remains intact. Do not invoke legacy publisher or use historical neutral tests as installed evidence.
+Preserve all 25 working source controls. Registration Ledger and Team Capacity contain named franchise data and remain source-only; do not copy their code into verified v0.1.1. The new original-JS/CSS candidate excludes HTML, artwork, neutral replacements and examples, retains reviewed existing type declarations and approved code docs/license/metadata, and is deferred. Historical v0.1.0 remains intact. Do not invoke legacy publisher or use historical neutral tests as installed evidence.
 
 Maintain peaceful fictional models. Dice Distribution describes abstract frequencies, not betting; Letter Route is a toy graph, not a real navigation or tactical plan. Friendly Cipher is educational, not security. Keep native selectors, labels and real output checks accurate.
