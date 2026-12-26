@@ -74,4 +74,4 @@ For each chosen pair index and direction, the program constructs a quadratic dec
 
 ## New code-only design boundary
 
-Preserve source illustrations and all existing model behavior. Historical v0.1.0 used neutral placeholders; proposed deferred v0.1.1 contains no HTML, original or neutral artwork. Host-supplied layout must retain native labels, status and control constraints. Registration Ledger and Team Capacity remain source-only due to named character records. No new art or package submission is authorized.
+Preserve source illustrations and all existing model behavior. Historical v0.1.0 used neutral placeholders; proposed verified v0.1.1 contains no HTML, original or neutral artwork. Host-supplied layout must retain native labels, status and control constraints. Registration Ledger and Team Capacity remain source-only due to named character records. No new art or package submission is authorized.
