@@ -71,3 +71,7 @@ For each chosen pair index and direction, the program constructs a quadratic dec
 **Accessibility:** Native range controls and numerical arc count give nonvisual feedback. Decorative line shape is secondary.
 
 **Boundary:** Pure ornament SVG; no real water systems, pressure, physical construction or hazardous advice. Review [source guide](garden-fountain/README.md), [fixture](garden-fountain/examples/scenario.json) and [actual selector contract](garden-fountain/API.md).
+
+## New code-only design boundary
+
+Preserve source illustrations and all existing model behavior. Historical v0.1.0 used neutral placeholders; proposed deferred v0.1.1 contains no HTML, original or neutral artwork. Host-supplied layout must retain native labels, status and control constraints. Registration Ledger and Team Capacity remain source-only due to named character records. No new art or package submission is authorized.
