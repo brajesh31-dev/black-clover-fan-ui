@@ -6,10 +6,10 @@ The source contains 25 independent peaceful guild-library controls and 26 existi
 |---|---|---|
 | Illustrated source | Existing source gallery and local inspection | Complete native chapter HTML, JS, CSS, source artwork and example fixtures. Not a code-only registry payload. |
 | Historical v0.1.0 | Preserve earlier neutral HTML/art version | Neutral geometric placeholders, markup and earlier software archive design; do not overwrite or reinterpret it as v0.1.1 evidence. |
-| Proposed v0.1.1 | Deferred; no new candidate publication verified | 23 original-code candidate JS/CSS runtimes, audited existing type-only declarations, code-focused docs/license and necessary metadata; no HTML, art, neutral SVG, examples or franchise data. |
+| Verified v0.1.1 | 24 new GitHub versions/releases verified; public npm submission deferred | 23 verified original JS/CSS runtimes, audited existing type-only declarations, code-focused docs/license and necessary metadata; no HTML, art, neutral SVG, examples or franchise data. |
 | Source-only holds | Registration Ledger and Team Capacity | Existing runtimes contain named franchise character records; preserve local illustrated source only. |
 
-The 23 technical candidates plus one umbrella (24 candidate artifacts) require exact path and rights audit. Do not include named-character held runtime in the umbrella or substitute decorative artwork to work around rights constraints. All 25 native controls stay in the source gallery, independent of candidate eligibility. The historical release/packages remain unchanged; current registry availability is not inferred from baseline manifests or documentation.
+The 23 eligible controls plus one umbrella (24 GitHub artifacts) passed exact path and rights audit. Do not include named-character held runtime in the umbrella or substitute decorative artwork to work around rights constraints. All 25 native controls stay in the source gallery, independent of candidate eligibility. The historical release/packages remain unchanged; current registry availability is not inferred from baseline manifests or documentation.
 
 ## Runtime and source boundaries
 
@@ -25,8 +25,10 @@ Install the actual reviewed archive offline into a clean consumer folder with sc
 
 ## Status and permission
 
-Actual npm staging, registry polling, login and submission remain deferred. Future offline scope variants are local archive tests only, not registry publication. New GitHub release/package publication must be separately authorized and independently verified at the exact artifact/version. Do not overwrite historical versions, guess registry availability, bypass access protections, share credentials or incur costs to complete validation. Read [installation](INSTALLATION.md), [release](RELEASE.md) and [testing](TESTING.md).
+Actual npm staging, registry polling, login and submission remain deferred. Future offline scope variants are local archive tests only, not registry publication. The new GitHub release/package publication is independently verified at the exact artifact/version. Do not overwrite historical versions, guess registry availability, bypass access protections, share credentials or incur costs to complete validation. Read [installation](INSTALLATION.md), [release](RELEASE.md) and [testing](TESTING.md).
 
 ## Reviewed package preparation
 
 The [exact source audit](../tools/source-audit.json) records 23 eligible original JS/CSS runtimes plus their existing type-only declarations and the two source-only holds. Run `node tools/build-clover-code-packages.mjs --source . --output /tmp/clover-code-only` using an empty destination, then `node tools/verify-clover-code-packages.mjs --source . --output /tmp/clover-code-only`. Across three offline destination scopes, all 72 archives installed independently, 414 exact existing source/type byte comparisons and 624 installed export resolutions passed, and 147 deterministic replay files matched. No HTML, artwork, media, neutral SVG replacement or example fixtures are included. The prior v0.1.0 release and illustrated source remain intact. Public npm submissions remain deferred.
+
+The [verified distribution inventory](STAGING-INVENTORY.md) separates GitHub public versions and the offline-ready npm archives.
