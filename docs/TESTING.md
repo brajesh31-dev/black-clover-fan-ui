@@ -1,6 +1,6 @@
 # Verification methods and honest evidence
 
-Run static contract, security, document link and offline package checks independently. Use an available compatible integrity-locked development browser runtime. Historical source, neutral and built artifact tests had different scope; proposed v0.1.1 consumer checks require exact installed JS/CSS and separate authorized fixtures. If the shell is unavailable, document blocker and keep deployment held until CI verifies. No fabricated pass or weakened test.
+Run static contract, security, document link and offline package checks independently. Use an available compatible integrity-locked development browser runtime. Historical source, neutral and built artifact tests had different scope; verified v0.1.1 consumer checks require exact installed JS/CSS and separate authorized fixtures. If the shell is unavailable, document blocker and keep deployment held until CI verifies. No fabricated pass or weakened test.
 
 ## Guild Job Board
 
@@ -73,6 +73,8 @@ For each chosen pair index and direction, the program constructs a quadratic dec
 **Boundary:** Pure ornament SVG; no real water systems, pressure, physical construction or hazardous advice. Review [source guide](../garden-fountain/README.md), [fixture](../garden-fountain/examples/scenario.json) and [actual selector contract](../garden-fountain/API.md).
 
 
-## Deferred candidate evidence
+## Verified archive evidence
 
-Registration Ledger and Team Capacity contain named franchise records and stay source-only. Proposed v0.1.1 retains 23 eligible original JS/CSS runtimes and existing type-only declarations, approved docs/license/metadata, plus umbrella. No HTML, artwork, neutral SVG, examples or named-character held runtime. Future separately authorized offline consumer verification must compare installed JS/CSS response bytes and actual requested locations against approved source and use authorized fixture markup externally, not source fallback. Historical neutral tests do not satisfy this stricter archive gate. No actual npm staging, polling or submission is requested.
+Registration Ledger and Team Capacity contain named franchise records and stay source-only. Verified v0.1.1 retains 23 eligible original JS/CSS runtimes and existing type-only declarations, approved docs/license/metadata, plus umbrella. No HTML, artwork, neutral SVG, examples or named-character held runtime. Future separately authorized offline consumer verification must compare installed JS/CSS response bytes and actual requested locations against approved source and use authorized fixture markup externally, not source fallback. Historical neutral tests do not satisfy this stricter archive gate. No actual npm staging, polling or submission is requested.
+
+Exact installed individual and umbrella archive tests passed 138 browser cases (69 per mode), including 276 actual installed JS/CSS browser response byte comparisons. See [distribution inventory](STAGING-INVENTORY.md).
