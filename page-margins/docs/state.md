@@ -12,6 +12,10 @@ Set width 200, ratio one and margin fifteen. Inner measures 170 by 170, area 289
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Displayed dimensions and area are model units, not millimetres or a real imposition/cutting instruction. The ratio is height/width (1.5 tall,1 square,.75 wide); margin applied equally on all four sides and effective margin capped at half dimensions. The scaled SVG diagram changes its view scale on dimension edits, so compare numeric output rather than visual pixel widths as physical measurements. Runtime listens input for ratio select as well.
+
 ### Input targets
 
 - `#width` — input range; declared attributes {"type": "range", "min": "80", "max": "240", "step": "10", "value": "160"}
