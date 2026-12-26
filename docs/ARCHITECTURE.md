@@ -91,3 +91,8 @@ For each chosen pair index and direction, the program constructs a quadratic dec
 **Accessibility:** Native range controls and numerical arc count give nonvisual feedback. Decorative line shape is secondary.
 
 **Boundary:** Pure ornament SVG; no real water systems, pressure, physical construction or hazardous advice. Review [source guide](../garden-fountain/README.md), [fixture](../garden-fountain/examples/scenario.json) and [actual selector contract](../garden-fountain/API.md).
+
+
+## Original-code consumer boundary
+
+Existing declarations describe native selector/fixture shapes, not exported JavaScript runtime APIs. Team Capacity and Registration Ledger retain named-character examples in the source only; the deferred candidate omits those runtimes along with markup/art/examples. Remaining original code requires compatible host DOM and actual installed-runtime checks. The gallery and its fixtures stay source-side. Do not confuse a source iframe with co-located component mounting or a complete code-only app.
