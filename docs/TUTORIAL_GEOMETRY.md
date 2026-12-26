@@ -14,7 +14,7 @@ An SVG creates n identical ellipses rotated by multiples of 360/n about center 1
 
 ## Ink Gradient
 
-RGB endpoint hex strings are split into bytes. For n swatches sample i/(n−1) and round each interpolated channel. Swapping endpoints reverses swatch sequence exactly.
+RGB endpoint hex strings are split into bytes. For n swatches sample i/(n−1) and round each interpolated channel. Swapping endpoints reverses the endpoints and recalculates all intermediate channels; one-unit differences at floating-point half-rounding ties can prevent exact byte-for-byte reversal.
 
 **Practice:** Set black and white with three swatches. Middle becomes #808080. Swap and check reversed order with unchanged midpoint. More swatches produce different intermediate steps.
 
