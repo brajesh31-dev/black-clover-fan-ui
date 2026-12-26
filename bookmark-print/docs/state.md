@@ -12,6 +12,10 @@ Type YN and select Circle. Three circles appear with uppercase initials YN. Sele
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+The source uses native text input capped at three UTF-16 code units in markup, then applies JavaScript uppercase conversion without trimming; the rendered string may expand for some Unicode mappings. Only three local vector motif centers and selected ribbon color change independently. Existing SVG serialization is a local decorative output, not an official emblem, approved artwork redistribution or printing instruction.
+
 ### Input targets
 
 - `#name` — input ; declared attributes {"value": "GC", "maxlength": "3"}
