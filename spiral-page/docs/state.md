@@ -12,6 +12,10 @@ Choose five turns and compare curve and numeric length; increasing radius stretc
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+The visible path data uses coordinates rounded to two decimal places, while the displayed polyline length adds distances between unrounded sampled points then rounds to one decimal. It is a 241-vertex approximation, not the exact continuous arc length or a physical measurement. The existing SVG export serializes the current visible path/host SVG; no separate illustration is embedded in that geometry. No SVG generated or downloaded in this documentation review.
+
 ### Input targets
 
 - `#turns` — input range; declared attributes {"type": "range", "min": "1", "max": "8", "value": "3"}
