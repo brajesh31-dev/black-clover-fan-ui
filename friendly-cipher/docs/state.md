@@ -12,6 +12,10 @@ The encrypted initial note Phhw dw wkh oleudub. reverses to Meet at the library.
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+The original panel is a toy reversible ASCII-letter transformation, not secure encryption, authentication, anonymity or covert communication. Reverse changes the actual input to current output and flips mode; it does not store history or export the pre-reversal state. Output length is JavaScript string length. Existing save requests current toy output text; no encoded or decoded message was created by this documentation review. Use neutral fictional examples only.
+
 ### Input targets
 
 - `#input` — textarea ; declared attributes {"maxlength": "180"}
