@@ -6,6 +6,8 @@ The expected independent fixture result is 2 CONFLICTS; inspect `#summary` after
 
 **Host integration issue:** if standalone works but iframe does not, check local HTTP origin, relative paths and that fixture JSON loads. A value assignment alone does not dispatch an input/change event. Review actual control IDs in [API](../API.md).
 
-**Visual issue:** verify decode of the component WebP or neutral SVG replacement and actual scroll width. Do not remove labels, disabled states or focus outlines just to fit a layout. Read ending time and named collisions independently of highlighted cards. Native time/range controls have keyboard behavior.
+**Visual issue:** for the illustrated source, verify decode of existing component WebP and actual scroll width. The separate v0.1.1 software-only preview omits HTML and artwork, including neutral SVG images; test compatible consumer-provided markup, native controls and actual CSS geometry. Do not remove labels, disabled states or focus outlines just to fit a layout. Read ending time and named collisions independently of highlighted cards. Native time/range controls have keyboard behavior.
 
 **Local export limit:** A toy same-day calendar model, not real reservations or timezone scheduling. Do not send any personal details or simulate actual service calls. Preserve exact test failure logs and viewport rather than changing assertions simply to get passing output.
+
+**Model-specific diagnosis:** An empty native start time returns early, leaving previous result, card hit flags and summary visible without an invalid marker. Reset restores 09:15 and 60 minutes; otherwise choose a valid time to recalculate. Cross-midnight output wraps the displayed end only; it does not evaluate bookings on a following day. Strict overlap excludes touching boundaries.
