@@ -12,6 +12,10 @@ Choose two colored geometric tiles to swap positions, retain the palette counts 
 
 Nine tile values initially repeat Emerald, Gold, Ivory three times. First click stores selection, second swaps two positions if distinct. Snapshots preserve old permutation and undo restores it.
 
+## Source-specific state boundary
+
+First click selects an index; clicking same index again cancels without snapshot. Clicking a distinct index snapshots and swaps even if both colors equal; counts remain invariant. Undo restores previous array and clears selection. Reset restores initial array and clears whole history, not undoable.
+
 ## Worked practice
 
 Select Tile 1 Emerald: summary requests second tile. Choose Tile 2 Gold and read new tile labels. Counts remain three each. Undo restores both positions and clears selection.
@@ -36,17 +40,21 @@ Serve the entire edition using a local HTTP server:
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open `diamond-tiles/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+Open `diamond-tiles/examples/index.html` in that origin. To pack from the historical illustrated source checkout and install the existing local archive offline (not the v0.1.1 code-only preview):
 
 ```sh
 npm pack ./diamond-tiles --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-clover-diamond-tiles-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+### Separate v0.1.1 distribution boundary
+
+Historical v0.1.0 artifacts and illustrated source archives remain unchanged. The separate planned v0.1.1 preview contains exact eligible original JS/CSS and existing vetted type-only DOM declarations, software notices and package metadata. It contains no HTML, artwork, neutral SVG replacement, named fixtures, examples or applications. Consumers supply compatible authorized DOM markup; type declarations do not create runtime module exports.
+
+After the eligible v0.1.1 GitHub Packages artifact is actually published and registry authentication/visibility verified, the conditional command is:
 
 ```sh
-npm install @brajesh31-dev/clover-diamond-tiles@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/clover-diamond-tiles@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+No current v0.1.1 registry availability is asserted. Public npm preparation is separate and actual npmjs.org submission is deferred.
