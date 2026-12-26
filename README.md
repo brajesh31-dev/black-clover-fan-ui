@@ -4,7 +4,7 @@
 
 **25 independently functioning browser controls · 26 original generated fan-inspired illustrations · static local software with no runtime dependencies**
 
-[Live gallery](https://brajesh31-dev.github.io/black-clover-fan-ui/) · [Source repository](https://github.com/brajesh31-dev/black-clover-fan-ui) · [Anime Trending December 20 2026 reference](https://www.animetrending.com/charts/top-anime/2026-12-20)
+[Live gallery](https://brajesh31-dev.github.io/black-clover-fan-ui/) · [Source repository](https://github.com/brajesh31-dev/black-clover-fan-ui)
 
 This unofficial collection is framed as a peaceful guild library: an illustrated peaceful library and guild workroom, fictitious membership records, botanical ornaments, geometric puzzles and creative stationery. The emerald, aged gold, forest ink and warm paper palette evokes a hand-bound reading manuscript without reproducing official frames, logos or dialogue. The original generated illustrations are scene context, not substitutes for interaction. Each component runs independently as native HTML, CSS and JavaScript. The project contains no combat, hazardous instruction, real navigation or real service actions.
 
@@ -14,10 +14,12 @@ The underlying anime property and character names remain with their rights holde
 
 - [Explore the guild library](#explore-the-guild-library)
 - [Run locally and integrate](#run-locally-and-integrate)
+- [Installation and distribution editions](#installation-and-distribution-editions)
 - [Component catalog](#component-catalog)
 - [Architecture and verification](#architecture-and-verification)
 - [Accessibility and design](#accessibility-and-design)
 - [Security and release boundaries](#security-and-release-boundaries)
+- [Original-code consumer boundary](#original-code-consumer-boundary)
 - [Developer documentation](#developer-documentation)
 
 ## Explore the guild library
@@ -42,24 +44,23 @@ python3 -m http.server 8080 --bind 127.0.0.1
 
 Open http://127.0.0.1:8080/ and select a chapter. Standalone component HTML can also be opened from disk. Fixture-backed examples need same-origin HTTP to load the local scenario JSON. Press Run sample when Ready appears; it applies native events into the actual component iframe and checks the specified live model. Reload panel before repeating. Each independent component provides a local operating guide, state contract, keyboard review, integration directions, design token inventory, QA check, API selector documentation and troubleshooting case.
 
-Illustrated source packages are private npm manifests to avoid accidental registry publication. Pack and install a local archive using:
+## Installation and distribution editions
 
-```sh
-npm pack . --offline --ignore-scripts --pack-destination .
-npm install --offline ./brajesh31-dev-black-clover-fan-ui-0.1.0.tgz --ignore-scripts
-```
+The illustrated source manifests are private because they contain the complete gallery, all 25 independent controls, original fan-inspired WebP assets and source examples. That complete source is for local/source gallery use, not a redistributable code-only archive.
 
-For original-software distribution, a separately staged candidate substitutes neutral SVG decoration for fan WebP, retains underlying IP exclusions, and validates exact archives offline. Once an authorized maintainer actually publishes the corresponding code-only version to GitHub Packages and you authenticate for that registry:
+Historical v0.1.0 used an earlier neutral-geometry/HTML package design. Preserve any historical release/tag and existing package versions; do not relabel them or claim they verify the proposed new format. Proposed v0.1.1 is a distinct deferred original-code-only scope: reviewed original JS/CSS, audited existing type-only declarations, approved code-focused documentation/license and necessary package metadata; no HTML, art, neutral SVG replacements or examples.
 
-```sh
-npm install @brajesh31-dev/black-clover-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
+**Team Capacity and Registration Ledger are source-only holds** because the existing runtime embeds named franchise character records. The other 23 controls plus an umbrella are technical candidates subject to exact original-code path and provenance review. All 25 remain in the existing source gallery.
 
-This is a conditional command, not a claim of publication. Each component below has an independent package name and exact local install directions in its guide. No public npm registry publication is instructed.
+Actual npm staging, login, registry polling, submission and new publication are deferred. No candidate registry installation endpoint is claimed. If an exact reviewed local archive becomes available and its use is authorized, install into a clean separate consumer directory with scripts disabled:
+
+    npm install --offline --ignore-scripts /path/to/reviewed-code-only-archive.tgz
+
+This is a conditional local placeholder path rather than an available archive or instruction to stage it today. See [installation](docs/INSTALLATION.md), [package editions](docs/PACKAGES.md) and [release policy](docs/RELEASE.md).
 
 ## Component catalog
 
-Each entry below links the illustration, actual standalone implementation, source-specific state/accessibility guide and executable example. Expected fixture outcomes come from the actual source and existing browser assertions; static checks alone do not establish browser passing status.
+Each entry below links the illustration, actual standalone implementation, source-specific state/accessibility guide and executable example. Expected fixture outcomes come from actual source and existing browser assertions; static checks alone do not establish browser passing status. Distribution identities are deferred v0.1.1 candidates, not executable install commands or proof of publication. Two held controls remain source-only.
 
 ### Guild operations
 
@@ -71,7 +72,7 @@ Move fictional peaceful guild errands through waiting, active and completed work
 
 [Standalone](guild-job-board/index.html) · [Complete guide](guild-job-board/README.md) · [Example](guild-job-board/examples/index.html) · [API](guild-job-board/API.md)
 
-`npm install @brajesh31-dev/clover-guild-job-board@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-guild-job-board@0.1.1` (deferred).
 
 #### Guild Calendar
 
@@ -81,7 +82,7 @@ Calculate actual ending time of a fictional meeting and detect overlap against f
 
 [Standalone](guild-calendar/index.html) · [Complete guide](guild-calendar/README.md) · [Example](guild-calendar/examples/index.html) · [API](guild-calendar/API.md)
 
-`npm install @brajesh31-dev/clover-guild-calendar@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-guild-calendar@0.1.1` (deferred).
 
 #### Team Capacity
 
@@ -91,7 +92,7 @@ Assign harmless fictional guild duties to members with weighted workload capacit
 
 [Standalone](team-capacity/index.html) · [Complete guide](team-capacity/README.md) · [Example](team-capacity/examples/index.html) · [API](team-capacity/API.md)
 
-`npm install @brajesh31-dev/clover-team-capacity@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+**Source-only (held): named character runtime records.**
 
 #### Guild Ticket Queue
 
@@ -101,7 +102,7 @@ Issue fictional priority tickets and call the next ticket by priority then arriv
 
 [Standalone](guild-ticket-queue/index.html) · [Complete guide](guild-ticket-queue/README.md) · [Example](guild-ticket-queue/examples/index.html) · [API](guild-ticket-queue/API.md)
 
-`npm install @brajesh31-dev/clover-guild-ticket-queue@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-guild-ticket-queue@0.1.1` (deferred).
 
 #### Letter Route
 
@@ -111,7 +112,7 @@ Find the fewest-hop route between fictional guild desks by breadth-first search,
 
 [Standalone](letter-route/index.html) · [Complete guide](letter-route/README.md) · [Example](letter-route/examples/index.html) · [API](letter-route/API.md)
 
-`npm install @brajesh31-dev/clover-letter-route@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-letter-route@0.1.1` (deferred).
 
 ### Guild ledger
 
@@ -123,7 +124,7 @@ Explore fictional guild membership tiers from model merit points, with actual th
 
 [Standalone](merit-rank/index.html) · [Complete guide](merit-rank/README.md) · [Example](merit-rank/examples/index.html) · [API](merit-rank/API.md)
 
-`npm install @brajesh31-dev/clover-merit-rank@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-merit-rank@0.1.1` (deferred).
 
 #### Shelf Transfer
 
@@ -133,7 +134,7 @@ Move decorative indivisible tokens between two fictional shelves with capacity c
 
 [Standalone](shelf-transfer/index.html) · [Complete guide](shelf-transfer/README.md) · [Example](shelf-transfer/examples/index.html) · [API](shelf-transfer/API.md)
 
-`npm install @brajesh31-dev/clover-shelf-transfer@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-shelf-transfer@0.1.1` (deferred).
 
 #### Registration Ledger
 
@@ -143,7 +144,7 @@ Register fictional guild readers with normalized unique identifiers, reject dupl
 
 [Standalone](registration-ledger/index.html) · [Complete guide](registration-ledger/README.md) · [Example](registration-ledger/examples/index.html) · [API](registration-ledger/API.md)
 
-`npm install @brajesh31-dev/clover-registration-ledger@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+**Source-only (held): named character runtime records.**
 
 #### Supply Batches
 
@@ -153,7 +154,7 @@ Split a fictional shipment into full crates of chosen capacity and a remainder, 
 
 [Standalone](supply-batches/index.html) · [Complete guide](supply-batches/README.md) · [Example](supply-batches/examples/index.html) · [API](supply-batches/API.md)
 
-`npm install @brajesh31-dev/clover-supply-batches@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-supply-batches@0.1.1` (deferred).
 
 #### Report Editor
 
@@ -163,7 +164,7 @@ Write a fictional guild report with live word and character counts, a model leng
 
 [Standalone](report-editor/index.html) · [Complete guide](report-editor/README.md) · [Example](report-editor/examples/index.html) · [API](report-editor/API.md)
 
-`npm install @brajesh31-dev/clover-report-editor@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-report-editor@0.1.1` (deferred).
 
 ### Grimoire geometry
 
@@ -175,17 +176,17 @@ Compose a purely decorative botanical rosette using petals, color and central ga
 
 [Standalone](rosette-geometry/index.html) · [Complete guide](rosette-geometry/README.md) · [Example](rosette-geometry/examples/index.html) · [API](rosette-geometry/API.md)
 
-`npm install @brajesh31-dev/clover-rosette-geometry@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-rosette-geometry@0.1.1` (deferred).
 
 #### Ink Gradient
 
 <img src="ink-gradient/assets/ink-gradient.webp" width="225" alt="Original unofficial Ink Gradient guild scene">
 
-Generate a sequence of interpolated RGB color swatches between two digital inks, select swatch count, and export a real SVG gradient strip. RGB endpoint hex strings are split into bytes. For n swatches sample i/(n−1) and round each interpolated channel. Swapping endpoints reverses swatch sequence exactly. Set black and white with three swatches. Middle becomes #808080. Swap and check reversed order with unchanged midpoint. More swatches produce different intermediate steps. Expected representative result: **#000000#808080#FFFFFF**. Digital colors only, local SVG export; not pigments or material prescriptions.
+Generate a sequence of interpolated RGB color swatches between two digital inks, select swatch count, and export a real SVG gradient strip. RGB endpoint hex strings are split into bytes. For n swatches sample i/(n−1) and round each interpolated channel. Swapping endpoints reverses the endpoints and recalculates all intermediate channels; one-unit differences at floating-point half-rounding ties can prevent exact byte-for-byte reversal. Set black and white with three swatches. Middle becomes #808080. Swap and check reversed order with unchanged midpoint. More swatches produce different intermediate steps. Expected representative result: **#000000#808080#FFFFFF**. Digital colors only, local SVG export; not pigments or material prescriptions.
 
 [Standalone](ink-gradient/index.html) · [Complete guide](ink-gradient/README.md) · [Example](ink-gradient/examples/index.html) · [API](ink-gradient/API.md)
 
-`npm install @brajesh31-dev/clover-ink-gradient@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-ink-gradient@0.1.1` (deferred).
 
 #### Diamond Tiles
 
@@ -195,7 +196,7 @@ Choose two colored geometric tiles to swap positions, retain the palette counts 
 
 [Standalone](diamond-tiles/index.html) · [Complete guide](diamond-tiles/README.md) · [Example](diamond-tiles/examples/index.html) · [API](diamond-tiles/API.md)
 
-`npm install @brajesh31-dev/clover-diamond-tiles@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-diamond-tiles@0.1.1` (deferred).
 
 #### Knot Lattice
 
@@ -205,7 +206,7 @@ Select edges between decorative lattice points and calculate the graph degree at
 
 [Standalone](knot-lattice/index.html) · [Complete guide](knot-lattice/README.md) · [Example](knot-lattice/examples/index.html) · [API](knot-lattice/API.md)
 
-`npm install @brajesh31-dev/clover-knot-lattice@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-knot-lattice@0.1.1` (deferred).
 
 #### Spiral Page
 
@@ -215,7 +216,7 @@ Draw an illustrative Archimedean spiral using turn count and radial extent; expo
 
 [Standalone](spiral-page/index.html) · [Complete guide](spiral-page/README.md) · [Example](spiral-page/examples/index.html) · [API](spiral-page/API.md)
 
-`npm install @brajesh31-dev/clover-spiral-page@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-spiral-page@0.1.1` (deferred).
 
 #### Garden Fountain
 
@@ -225,7 +226,7 @@ Create purely decorative fountain arcs in a mathematical SVG model, varying the 
 
 [Standalone](garden-fountain/index.html) · [Complete guide](garden-fountain/README.md) · [Example](garden-fountain/examples/index.html) · [API](garden-fountain/API.md)
 
-`npm install @brajesh31-dev/clover-garden-fountain@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-garden-fountain@0.1.1` (deferred).
 
 ### Library desk
 
@@ -237,7 +238,7 @@ Calculate a fictional grimoire reading estimate from pages and a chosen model pa
 
 [Standalone](reading-estimate/index.html) · [Complete guide](reading-estimate/README.md) · [Example](reading-estimate/examples/index.html) · [API](reading-estimate/API.md)
 
-`npm install @brajesh31-dev/clover-reading-estimate@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-reading-estimate@0.1.1` (deferred).
 
 #### Scroll Catalog
 
@@ -247,7 +248,7 @@ Search and filter a fictional collection of scrolls, sort by page count or title
 
 [Standalone](scroll-catalog/index.html) · [Complete guide](scroll-catalog/README.md) · [Example](scroll-catalog/examples/index.html) · [API](scroll-catalog/API.md)
 
-`npm install @brajesh31-dev/clover-scroll-catalog@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-scroll-catalog@0.1.1` (deferred).
 
 #### Page Margins
 
@@ -257,7 +258,7 @@ Adjust modeled page size, aspect ratio and border margin to calculate printable 
 
 [Standalone](page-margins/index.html) · [Complete guide](page-margins/README.md) · [Example](page-margins/examples/index.html) · [API](page-margins/API.md)
 
-`npm install @brajesh31-dev/clover-page-margins@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-page-margins@0.1.1` (deferred).
 
 #### Bookmark Print
 
@@ -267,7 +268,7 @@ Create a decorative bookmark with personalized initial, border motif and ribbon 
 
 [Standalone](bookmark-print/index.html) · [Complete guide](bookmark-print/README.md) · [Example](bookmark-print/examples/index.html) · [API](bookmark-print/API.md)
 
-`npm install @brajesh31-dev/clover-bookmark-print@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-bookmark-print@0.1.1` (deferred).
 
 #### Friendly Cipher
 
@@ -277,7 +278,7 @@ Encode and decode harmless fictional friendly notes using a toy Caesar shift; pr
 
 [Standalone](friendly-cipher/index.html) · [Complete guide](friendly-cipher/README.md) · [Example](friendly-cipher/examples/index.html) · [API](friendly-cipher/API.md)
 
-`npm install @brajesh31-dev/clover-friendly-cipher@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-friendly-cipher@0.1.1` (deferred).
 
 ### Puzzle salon
 
@@ -289,7 +290,7 @@ Slide adjacent numbered tiles into the empty space of a solvable sample puzzle; 
 
 [Standalone](sliding-table/index.html) · [Complete guide](sliding-table/README.md) · [Example](sliding-table/examples/index.html) · [API](sliding-table/API.md)
 
-`npm install @brajesh31-dev/clover-sliding-table@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-sliding-table@0.1.1` (deferred).
 
 #### Constellation Sequence
 
@@ -299,7 +300,7 @@ Study a fixed sequence of fictional star symbols, hide it, and reproduce the ord
 
 [Standalone](constellation-sequence/index.html) · [Complete guide](constellation-sequence/README.md) · [Example](constellation-sequence/examples/index.html) · [API](constellation-sequence/API.md)
 
-`npm install @brajesh31-dev/clover-constellation-sequence@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-constellation-sequence@0.1.1` (deferred).
 
 #### Dice Distribution
 
@@ -309,7 +310,7 @@ Enumerate the theoretical sum distribution for two model numbered dice of chosen
 
 [Standalone](dice-distribution/index.html) · [Complete guide](dice-distribution/README.md) · [Example](dice-distribution/examples/index.html) · [API](dice-distribution/API.md)
 
-`npm install @brajesh31-dev/clover-dice-distribution@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-dice-distribution@0.1.1` (deferred).
 
 #### Hourglass Clock
 
@@ -319,7 +320,7 @@ Run a local countdown with a live hourglass fill model, pause/resume and reset; 
 
 [Standalone](hourglass-clock/index.html) · [Complete guide](hourglass-clock/README.md) · [Example](hourglass-clock/examples/index.html) · [API](hourglass-clock/API.md)
 
-`npm install @brajesh31-dev/clover-hourglass-clock@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed candidate identity: `@brajesh31-dev/clover-hourglass-clock@0.1.1` (deferred).
 
 ## Architecture and verification
 
@@ -336,19 +337,17 @@ The gallery adjusts its actual preview height. An embedded instance is independe
 Verification commands are designed for the locked development runtime:
 
 ```sh
-npm ci --prefix tools/test-runtime --ignore-scripts --no-audit --no-fund
-tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
-export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+# Use an already available compatible Playwright/Chromium runtime
+# Set PLAYWRIGHT_MODULE to its installed module path if required
 npm test
 npm run test:docs
 npm run test:security
 npm run test:browser
 npm run test:examples
 npm run test:pack
-node tools/stage-code-packages.cjs dist/code-only
 ```
 
-The original actual browser suite tests 25 controls and gallery at 930, 390 and 320 CSS pixels. The independent example suite checks each real iframe at all three widths, including reduced motion. Static contracts and local package installation exercise file integrity, not runtime browser behavior. The neutral stage and Pages artifact require their own browser checks. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
+The original actual browser suite tests 25 controls and gallery at 930, 390 and 320 CSS pixels. The independent example suite checks each real iframe at all three widths, including reduced motion. Static contracts and local package installation exercise file integrity, not runtime browser behavior. The historical neutral edition and Pages artifact have independent browser checks; neither establishes the proposed strict candidate. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
 
 ## Accessibility and design
 
@@ -356,16 +355,38 @@ Use native labels and visible focus rings. Textual status, counts, validation an
 
 ## Security and release boundaries
 
-All production components are dependency-free and local. They do not send data externally, make payments, open real locks, create real navigation information or perform actual event booking. Some provide explicit offline JSON or decorative SVG downloads. Never enter private data. Preserve the software-only license and neutral archive boundary.
+All production components are dependency-free and local. They do not send data externally, make payments, open real locks, create real navigation information or perform actual event booking. Some provide explicit offline JSON or decorative SVG downloads. Never enter private data. Preserve the software-only license and source-versus-original-code-only archive boundary. The old neutral-art/HTML v0.1.0 and proposed v0.1.1 are different editions.
 
 The development-only browser runtime is integrity-locked; an advisory audit must be run against current data before release. No current audit result is claimed by local documentation. Retain automated security alerts, legitimate security update proposals and private vulnerability reporting wherever available. The repository preference for a maintained main history is not a reason to weaken protections. The scheduled read-only audit complements, not replaces, real security remediation.
 
-GitHub Pages deployment is gated by source, offline archive, neutral staged and built artifact verification. Release and GitHub Packages workflows require explicit manual confirmation and separate authorized publication. No package release is implied by local verification; visibility and billing are separate account-level facts. Package distribution must not include fan raster art. Official anime IP remains excluded.
+The historical source/neutral/built-artifact verification corresponds to the prior archive format. New original-code-only candidates need exact source and installed artifact checks; do not dispatch historical staging/publisher scripts as v0.1.1 proof. Pages deployment, local archive evidence and registry publication are separate. The candidate excludes HTML, source/neutral artwork, examples and named-character runtime data. Actual npm staging, submission and new publication remain deferred; visibility and billing are not inferred. Official anime IP remains excluded.
+
+## Original-code consumer boundary
+
+The native component scripts are document-level IIFEs. The audited existing type declarations describe fixture, control and output selectors, not JavaScript runtime exports, a custom element factory, or an invented event-detail API. Preserve required native markup and unique IDs; executing two copies in one document is not supported by the existing source. The gallery's selected iframe or direct standalone document is the reliable current isolation pattern. Source controls remain independent: capacity assignment does not update registration or calendar, and scroll catalog search does not modify shelf transfer.
+
+```mermaid
+flowchart LR
+  A[Gallery search and chapter filters] --> B[Selected local iframe]
+  A --> C[Standalone document]
+  B --> D[Native form actions]
+  C --> D
+  D --> E[Independent fictional model]
+  E --> F[Text, card state or local geometry]
+  E --> G[Authored offline download]
+  H[Existing source artwork] --> B
+```
+
+The proposed v0.1.1 artifact is not a runnable illustrated page. Integrating hosts must supply compatible native markup and original or appropriately licensed art. For future separately authorized installed-package tests, load the actual installed JS/CSS paths and verify response bytes against approved source. Source HTML/art can be supplied as separate local test fixtures without becoming package contents; the test must fail on source-runtime fallback. Preserve existing typed declarations exactly when included, rather than inventing programmatic APIs. All example actions remain peaceful fictional models: the dice exercise describes abstract probability, not gambling; letter routes are invented graph relationships, not real navigation; toy cipher is reversible educational letter transformation, not protection.
 
 ## Developer documentation
 
 - [Design handbook](DESIGN.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Theme customization](docs/THEME.md)
 - [Architecture](docs/ARCHITECTURE.md) · [Examples](docs/EXAMPLES.md) · [Archive tutorial](docs/TUTORIAL_ARCHIVE.md) · [Geometry models](docs/TUTORIAL_GEOMETRY.md)
-- [Install and packages](docs/INSTALLATION.md) · [Testing](docs/TESTING.md) · [Performance](docs/PERFORMANCE.md) · [Troubleshooting](docs/TROUBLESHOOTING.md)
+- [Installation](docs/INSTALLATION.md) · [Package editions](docs/PACKAGES.md) · [Testing](docs/TESTING.md) · [Performance](docs/PERFORMANCE.md) · [Troubleshooting](docs/TROUBLESHOOTING.md)
 - [Privacy](docs/PRIVACY.md) · [Threat model](docs/THREAT_MODEL.md) · [Security](SECURITY.md) · [Dependency policy](docs/DEPENDENCIES.md)
 - [Release](docs/RELEASE.md) · [Maintenance](docs/MAINTAINERS.md) · [Contribution](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Conduct](CODE_OF_CONDUCT.md) · [Changelog](CHANGELOG.md) · [Notice](NOTICE.md)
+
+## Original-code archive preparation
+
+The 23 independently eligible original JS/CSS runtimes and existing type-only declarations passed exact source audit. Registration Ledger and Team Capacity remain in the illustrated source gallery, excluded from new code-only distribution due to character references. Across three destination scopes, all 72 archives installed offline with 414 exact installed original source/type byte matches and 624 export resolutions. See [package scope](docs/PACKAGES.md), [release procedure](docs/RELEASE.md) and [source audit](tools/source-audit.json). Public npm submissions remain deferred; the historical v0.1.0 edition remains unchanged.
