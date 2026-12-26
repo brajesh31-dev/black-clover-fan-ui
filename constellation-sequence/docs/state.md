@@ -12,6 +12,10 @@ Start and choose Leaf to get mismatch, then reset. Start again and choose Moon, 
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Start hides unrecalled symbols and cannot be clicked again while recall active. A mismatch sets failure and disables every choice, preserving already entered correct prefix. Reset (Show sequence to retry) returns to study mode with fixed target and clears progress; no randomization, hint generation or musical sequence. Correct completion likewise disables choices. This is a symbolic decorative memory exercise.
+
 ### Input targets
 
 - `#start` — button ; declared attributes {}
