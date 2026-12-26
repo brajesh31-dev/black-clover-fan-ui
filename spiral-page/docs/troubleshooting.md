@@ -6,6 +6,6 @@ The expected independent fixture result is 5 TURNS; inspect `#summary` after nat
 
 **Host integration issue:** if standalone works but iframe does not, check local HTTP origin, relative paths and that fixture JSON loads. A value assignment alone does not dispatch an input/change event. Review actual control IDs in [API](../API.md).
 
-**Visual issue:** verify decode of the component WebP or neutral SVG replacement and actual scroll width. Do not remove labels, disabled states or focus outlines just to fit a layout. The summary names turns and model length. Native ranges provide keyboard interaction; graph is not required to read output.
+**Visual issue:** verify decode of the component WebP in the historical illustrated source and actual scroll width. The proposed exact v0.1.1 code-only artifact contains no HTML, raster art or neutral SVG; supply compatible host markup and authorized decoration separately. Do not remove labels, disabled states or focus outlines just to fit a layout. The summary names turns and model length. Native ranges provide keyboard interaction; graph is not required to read output.
 
 **Local export limit:** Decorative geometry only, not manufacturing, real scale, or occult instructions. Do not send any personal details or simulate actual service calls. Preserve exact test failure logs and viewport rather than changing assertions simply to get passing output.
