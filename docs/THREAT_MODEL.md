@@ -1,6 +1,6 @@
 # Threat model and scope
 
-Important boundaries are public static source, local data, browser origin, neutral archive and manual publication tokens. Treat input as untrusted and preserve textContent or fixed safe SVG elements, avoid arbitrary HTML/network sinks. No real services, auth or payment. Keep security updates and alerts enabled; assess exact locked dependency advisories and review real repair proposals.
+Important boundaries are public static source, local data, browser origin, historical neutral archive, deferred reviewed code-only candidate and publication authorization. Treat input as untrusted and preserve textContent or fixed safe SVG elements, avoid arbitrary HTML/network sinks. No real services, auth or payment. Keep security updates and alerts enabled; assess exact locked dependency advisories and review real repair proposals.
 
 ## Guild Job Board
 
@@ -71,3 +71,8 @@ For each chosen pair index and direction, the program constructs a quadratic dec
 **Accessibility:** Native range controls and numerical arc count give nonvisual feedback. Decorative line shape is secondary.
 
 **Boundary:** Pure ornament SVG; no real water systems, pressure, physical construction or hazardous advice. Review [source guide](../garden-fountain/README.md), [fixture](../garden-fountain/examples/scenario.json) and [actual selector contract](../garden-fountain/API.md).
+
+
+## Candidate distribution risk
+
+Named-character data can leak through otherwise original runtime files. Registration Ledger and Team Capacity are explicitly held from proposed v0.1.1. Exclude HTML, source/neutral art, examples and franchise data; verify exact original JS/CSS and existing declaration paths, installed byte provenance and scope. Historical v0.1.0 package artifacts remain immutable. Actual registry operations and new preparation are deferred.
